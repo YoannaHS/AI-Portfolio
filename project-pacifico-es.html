@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO & Meta Tags (Traducidos) -->
+    <title>Caso de Estudio: UX de Captación de Talento en la Universidad del Pacífico - Yoanna Hernandez</title>
+    <meta name="description"
+        content="Un caso de estudio UX sobre cómo se incrementó la matrícula estudiantil en la Universidad del Pacífico en un 40% a través de video interactivo y una estrategia digital rediseñada.">
+    <meta name="keywords"
+        content="caso de estudio UX, captación de talento, admisiones universitarias, matrícula estudiantil, video interactivo, experiencia de usuario, Universidad del Pacífico, portafolio Yoanna Hernandez">
+    <meta property="og:title"
+        content="Caso de Estudio: UX de Captación de Talento en la Universidad del Pacífico - Yoanna Hernandez">
+    <meta property="og:description"
+        content="Descubre cómo un enfoque de diseño centrado en el usuario resultó en un aumento del 40% en las postulaciones de estudiantes para la Universidad del Pacífico.">
+    <meta property="og:image" content="https://yoannahernandez.com/assets/projects/pacifico/og-image-pacifico.jpg">
+    <meta property="og:url" content="https://yoannahernandez.com/project-pacifico-es.html">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Dependencias -->
+    <script src="https://cdn.tailwindcss.com/3.4.1"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.min.css">
+
+    <!-- Configuración de Tailwind -->
+        <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'display': ['"Space Grotesk"', 'sans-serif'],
+                        'body': ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        midnight: '#020b1a',
+                        deep: '#061a2f',
+                        ocean: '#0b2e4c',
+                        aqua: '#2fc3ff',
+                        accent: '#6f7cff',
+                        frost: '#d7f6ff',
+                        muted: '#8aa8c7',
+                        surface: '#10243a',
+                        surfaceAlt: '#0b1c33'
+                    },
+                    boxShadow: {
+                        glow: '0 24px 80px rgba(47, 195, 255, 0.25)',
+                    },
+                    borderRadius: {
+                        none: '0px',
+                        sm: '4px',
+                        DEFAULT: '10px',
+                        md: '16px',
+                        lg: '20px',
+                        xl: '28px',
+                        '2xl': '36px',
+                        '3xl': '48px',
+                        full: '9999px',
+                        button: '999px'
+                    },
+                    backgroundImage: {
+                        'hero-gradient': 'linear-gradient(135deg, #020b1a 0%, #082243 45%, #29bfff 100%)',
+                        'section-gradient': 'linear-gradient(155deg, rgba(4,19,35,0.96) 0%, rgba(10,42,68,0.94) 100%)'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-body bg-midnight text-frost antialiased case-study">
+
+    <!-- Header (Traducido y enlaces actualizados) -->
+    <header class="w-full bg-surface/80 backdrop-blur-sm z-50 sticky top-0 border-b border-white/10">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a class='text-lg font-bold uppercase tracking-widest hover:opacity-75 transition-opacity font-display' href='/'>YH</a>
+            <div class="flex items-center space-x-6">
+                <a class='group flex items-center text-sm uppercase tracking-wider text-white/75 hover:text-frost transition-colors' href='/#projects'>
+                    <i class="ri-arrow-left-line mr-2 transform group-hover:-translate-x-1 transition-transform"></i>
+                    Volver a Proyectos
+                </a>
+                <a class='flex items-center text-sm uppercase tracking-wider text-white/75 hover:text-frost transition-colors' href='/project-pacifico' language-switcher title='View in English'>
+                    <!-- UK Flag SVG -->
+                    <svg class="w-5 h-auto rounded-sm shadow-sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30">
+                        <clipPath id="a">
+                            <path d="M0 0v30h60V0z" />
+                        </clipPath>
+                        <clipPath id="b">
+                            <path d="M30 15h30v15H30v-15zM0 0h30v15H0V0z" />
+                        </clipPath>
+                        <g clip-path="url(#a)">
+                            <path d="M0 0v30h60V0z" fill="#00247d" />
+                            <path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6" />
+                            <path d="M0 0l60 30m0-30L0 30" clip-path="url(#b)" stroke="#cf142b" stroke-width="4" />
+                            <path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10" />
+                            <path d="M30 0v30M0 15h60" stroke="#cf142b" stroke-width="6" />
+                        </g>
+                    </svg>
+                    <span id="language-switcher-text" class="ml-2 font-semibold">EN</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección Hero (Traducida) -->
+        <section class="text-center container mx-auto px-6 pt-24 pb-16 md:pt-32 md:pb-24">
+            <p class="text-sm uppercase tracking-widest text-white/70 mb-4">Landing Page - 2023</p>
+            <h1 class="font-display text-5xl md:text-7xl font-bold text-frost max-w-4xl mx-auto">Captación de Talento
+            </h1>
+            <p class="text-lg md:text-xl leading-relaxed mt-6 max-w-3xl mx-auto break-words">
+                Esta iniciativa implicó el desarrollo de una landing page dinámica utilizando la plataforma VideoAsk,
+                que permite <span class="text-custom-rose">flujos de video interactivos</span> adaptados a la
+                necesidad del usuario. Diseñada específicamente para futuros estudiantes universitarios, la página
+                mostraba testimonios en video de estudiantes actuales de la Universidad del Pacífico. A través de un
+                formato altamente personalizado e intuitivo, los estudiantes discutían con franqueza sus desafíos
+                académicos, actividades extracurriculares y experiencias sociales. Como resultado, la landing page
+                generó <span class="text-custom-rose">un aumento del 40% en los leads</span> de posibles postulantes,
+                demostrando la eficacia del enfoque para atraer y convertir a los estudiantes interesados.
+            </p>
+        </section>
+
+        <!-- IMAGEN DE PORTADA A TODO LO ANCHO -->
+        <div class="w-full h-[60vh]">
+            <img src="assets/pacifico/fachada-up.jpg" alt="Campus de la Universidad del Pacífico"
+                class="w-full h-full object-cover object-top">
+        </div>
+
+        <!-- SECCIÓN 1: INTRO (Traducida) -->
+        <section class="container mx-auto px-6 pt-24 pb-16 md:pt-32 md:pb-24">
+            <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <div class="flex justify-center md:justify-end">
+                    <div class="text-left max-w-lg">
+                        <div class="mb-8">
+                            <h2 class="font-display text-4xl md:text-5xl font-bold text-frost">Resumen del Proyecto
+                            </h2>
+                            <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mt-4"></div>
+                        </div>
+                        <p class="text-sm uppercase tracking-widest text-white/70 mb-4">WEBSITE - UNIVERSIDAD DEL
+                            PACÍFICO</p>
+                        <p class="text-lg leading-relaxed mt-6 break-words">
+                            La educación en crisis por el COVID-19: ¿cómo impactó la pandemia en las matrículas
+                            universitarias? En los últimos tres años, se ha notado una disminución en el número de
+                            postulaciones e ingresos a la universidad, situación que se agravó con la pandemia. Ante
+                            este escenario, el objetivo fue aumentar las matrículas y se implementaron métodos de
+                            investigación para determinar la mejor manera de llegar a los estudiantes de secundaria en
+                            sus últimos años.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex justify-center md:justify-start md:ml-12">
+                    <div
+                        class="relative w-[300px] h-[600px] bg-surfaceAlt rounded-[40px] border-[14px] border-white/10 overflow-hidden shadow-2xl">
+                        <video class="absolute top-0 left-0 w-full h-full object-cover"
+                            src="assets/pacifico/intro-video.mp4" autoplay loop muted playsinline></video>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: PROBLEMA (Traducida) -->
+        <section class="py-20 md:py-28 bg-surface/80 backdrop-blur-lg">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto">
+                    <h2 class="font-display text-4xl font-semibold text-frost">El Problema</h2>
+                    <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mx-auto mt-4"></div>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto mt-16 text-center">
+                    <div class="py-16 px-8 bg-surface">
+                        <h3 class="font-display text-xl font-semibold text-white/90 uppercase tracking-wider">
+                            Incertidumbre sobre la transición</h3>
+                        <p class="mt-5 text-white/75">¿Cómo mostrar la vida universitaria de un alumno en La Pacífico?
+                        </p>
+                    </div>
+                    <div class="py-16 px-8 bg-surface">
+                        <h3 class="font-display text-xl font-semibold text-white/90 uppercase tracking-wider">Miedo a
+                            elegir la carrera equivocada</h3>
+                        <p class="mt-5 text-white/75">¿Cómo ayudar a los alumnos a elegir una carrera acorde a su
+                            vocación?</p>
+                    </div>
+                    <div class="py-16 px-8 bg-surface">
+                        <h3 class="font-display text-xl font-semibold text-white/90 uppercase tracking-wider">Falta de
+                            confianza en el contenido</h3>
+                        <p class="mt-5 text-white/75">¿Cómo conectar genuinamente con los alumnos a través de un mensaje
+                            auténtico?</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: SOLUCIÓN (Traducida) -->
+        <section class="py-20 md:py-28">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto mb-16 md:mb-20">
+                    <h2 class="font-display text-4xl font-semibold text-frost">La Solución</h2>
+                    <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mx-auto mt-4"></div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-16 items-start">
+                    <div class="text-left">
+                        <p class="text-lg text-white/75 leading-relaxed mb-12">
+                            Una landing page con videos interactivos y una estrategia digital rediseñada para conectar
+                            de forma auténtica con los futuros estudiantes. Aprovechando la tecnología de video
+                            interactivo, la plataforma tradujo con éxito las voces genuinas de los estudiantes en una
+                            herramienta de reclutamiento convincente, posicionando a la universidad como la opción más
+                            adecuada e inspiradora a través de una narrativa que se sintió sincera y accesible.
+                        </p>
+                        <div class="space-y-10">
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0 bg-surface p-3 rounded-full">
+                                    <i class="ri-movie-2-line text-white/75 text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-display text-2xl font-semibold text-white/90">Generar conexión a
+                                        través del <span class="text-custom-rose">storytelling</span></h3>
+                                    <p class="mt-2 text-white/75 leading-relaxed">Compartir la experiencia universitaria
+                                        contada por los propios alumnos.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0 bg-surface p-3 rounded-full">
+                                    <i class="ri-megaphone-line text-white/75 text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-display text-2xl font-semibold text-white/90">Rediseñar la
+                                        estrategia de Marketing Digital</h3>
+                                    <p class="mt-2 text-white/75 leading-relaxed">Comunicación por correo electrónico
+                                        con contenido relacionado a las carreras de interés y datos de los asesores
+                                        académicos.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0 bg-surface p-3 rounded-full">
+                                    <i class="ri-lightbulb-flash-line text-white/75 text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-display text-2xl font-semibold text-white/90">Eventos y Talleres
+                                        Experienciales</h3>
+                                    <p class="mt-2 text-white/75 leading-relaxed">Los eventos de carrera deben ser
+                                        dinámicos para que los alumnos se vayan con una idea más clara y práctica de lo
+                                        que les espera.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-center items-start gap-4 md:gap-6">
+                        <div class="flex flex-col gap-4 md:gap-6 w-1/2">
+                            <div class="relative w-full aspect-[9/16] bg-surface/40 rounded-xl shadow-lg overflow-hidden">
+                                <video class="w-full h-full object-cover" autoplay loop muted playsinline>
+                                    <source src="assets/pacifico/alumno-1.mp4" type="video/mp4">
+                                </video>
+                                <div class="absolute inset-0 bg-midnight/40 z-10"></div>
+                                <div class="absolute inset-0 flex justify-end items-end z-20">
+                                    <script
+                                        src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs"
+                                        type="module"></script>
+                                    <dotlottie-player
+                                        src="https://lottie.host/f274a017-420b-45a9-bb44-9a4940e99969/EGtMuPOS0s.lottie"
+                                        background="transparent" speed="1" style="width: 200px; height: 200px" loop
+                                        autoplay></dotlottie-player>
+                                </div>
+                            </div>
+                            <div class="relative w-full aspect-[9/16] bg-surface/40 rounded-xl shadow-lg overflow-hidden">
+                                <video class="w-full h-full object-cover" autoplay loop muted playsinline>
+                                    <source src="assets/pacifico/alumno-2.mp4" type="video/mp4">
+                                </video>
+                                <div class="absolute inset-0 bg-midnight/40 z-10"></div>
+                                <div class="absolute inset-0 flex justify-end items-end z-20">
+                                    <script
+                                        src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs"
+                                        type="module"></script>
+                                    <dotlottie-player
+                                        src="https://lottie.host/721cbd1d-e2c7-4fd6-a5e6-b196c4576942/IyjZG2D8qL.lottie"
+                                        background="transparent" speed="1" style="width: 200px; height: 200px" loop
+                                        autoplay></dotlottie-player>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-4 md:gap-6 w-1/2 mt-12">
+                            <div class="relative w-full aspect-[9/16] bg-surface/40 rounded-xl shadow-lg overflow-hidden">
+                                <video class="w-full h-full object-cover" autoplay loop muted playsinline>
+                                    <source src="assets/pacifico/alumno-3.mp4" type="video/mp4">
+                                </video>
+                                <div class="absolute inset-0 bg-midnight/40 z-10"></div>
+                                <div class="absolute inset-0 flex justify-end items-end z-20">
+                                    <script
+                                        src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs"
+                                        type="module"></script>
+                                    <dotlottie-player
+                                        src="https://lottie.host/0a369486-81f8-4b7b-90f4-0aa1c96c813b/PdCYZjNrZg.lottie"
+                                        background="transparent" speed="1" style="width: 100px; height: 100px" loop
+                                        autoplay></dotlottie-player>
+                                </div>
+                            </div>
+                            <div class="relative w-full aspect-[9/16] bg-surface/40 rounded-xl shadow-lg overflow-hidden">
+                                <video class="w-full h-full object-cover" autoplay loop muted playsinline>
+                                    <source src="assets/pacifico/alumno-4.mp4" type="video/mp4">
+                                </video>
+                                <div class="absolute inset-0 bg-midnight/40 z-10"></div>
+                                <div class="absolute inset-0 flex justify-end items-end z-20">
+                                    <script
+                                        src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs"
+                                        type="module"></script>
+                                    <dotlottie-player
+                                        src="https://lottie.host/f274a017-420b-45a9-bb44-9a4940e99969/EGtMuPOS0s.lottie"
+                                        background="transparent" speed="1" style="width: 200px; height: 200px" loop
+                                        autoplay></dotlottie-player>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: THE TEAM (Traducida) -->
+        <section class="py-20 md:py-28 bg-surface/80 backdrop-blur-lg">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto">
+                    <h2 class="font-display text-4xl font-semibold text-frost">El Equipo</h2>
+                    <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mx-auto mt-4"></div>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto mt-16 text-ce">
+                    <div class="p-12 bg-surface rounded-lg">
+                        <h3 class="font-display text-2xl font-semibold text-frost mb-4">Mi Rol</h3>
+                        <ul class="space-y-2 text-white/75">
+                            <li>• Diseñadora UX</li>
+                            <li>• Investigadora UX</li>
+                        </ul>
+                    </div>
+                    <div class="p-12 bg-surface rounded-lg">
+                        <h3 class="font-display text-2xl font-semibold text-frost mb-4">Equipo</h3>
+                        <ul class="space-y-2 text-white/75">
+                            <li>• Marketing: 5</li>
+                            <li>• Producto: 3</li>
+                            <li>• UX: 3</li>
+                            <li>• Arquitectura: 1</li>
+                        </ul>
+                    </div>
+                    <div class="p-12 bg-surface rounded-lg">
+                        <h3 class="font-display text-2xl font-semibold text-frost mb-4">Cronología</h3>
+                        <ul class="space-y-2 text-white/75">
+                            <li>• 3 semanas: Investigación y alianzas con proveedores</li>
+                            <li>• 5 semanas: Definición, diseño y pruebas</li>
+                            <li>• 6 semanas: Implementación y lanzamiento a producción</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 5: RESULTADO (Traducida) -->
+        <section class="py-20 md:py-28 bg-section-gradient text-frost">
+            <div class="container mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+                <div class="text-center md:text-left">
+                    <h2 class="font-display text-6xl md:text-8xl font-bold">El Resultado</h2>
+                    <i class="ri-arrow-down-line text-6xl mt-4"></i>
+                    <p class="mt-6 text-lg text-white/60 max-w-md">
+                        Se implementó una plataforma web que permite a los postulantes compartir sus experiencias
+                        universitarias a través de videos interactivos, brindando a los futuros estudiantes una visión
+                        más clara de la vida universitaria.
+                    </p>
+                </div>
+                <div
+                    class="h-[400px] md:h-[500px] w-full bg-section-gradient rounded-lg overflow-hidden border-2 border-white/12">
+                    <div class="bg-surfaceAlt p-2 flex items-center space-x-2">
+                        <span class="w-3 h-3 bg-red-500 rounded-full"></span>
+                        <span class="w-3 h-3 bg-yellow-500 rounded-full"></span>
+                        <span class="w-3 h-3 bg-green-500 rounded-full"></span>
+                        <div class="flex-grow text-center">
+                            <a href="https://admision.up.edu.pe/vlog/" target="_blank"
+                                class="text-xs text-white/65 hover:text-white">https://admision.up.edu.pe/vlog/</a>
+                        </div>
+                    </div>
+                    <iframe src="https://admision.up.edu.pe/vlog/" class="w-full h-full" style="border:none;"
+                        title="Sitio Web del Proyecto Universidad del Pacífico"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 6: TECNOLOGÍAS (FONDO NEGRO) -->
+        <section class="py-20 md:py-28 bg-surface text-frost">
+            <div class="container mx-auto px-6">
+                <h2 class="font-display text-3xl font-semibold text-center text-frost">Tecnologías y Herramientas
+                    Utilizadas</h2>
+                <div class="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center mt-12">
+                    <div class="flex flex-col items-center p-4">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg"
+                            alt="Logo de Figma" class="h-12 w-12 mb-4 filter invert">
+                        <h3 class="font-display font-semibold text-lg text-frost mt-2">Figma</h3>
+                        <p class="text-sm text-white/65">Prototipado y Diseño</p>
+                    </div>
+                    <div class="flex flex-col items-center p-4">
+                        <img src="assets/pacifico/loom.svg" alt="Logo de Loom" class="h-12 w-12 mb-4">
+                        <h3 class="font-display font-semibold text-lg text-frost mt-2">Loom</h3>
+                        <p class="text-sm text-white/65">Entrevistas</p>
+                    </div>
+                    <div class="flex flex-col items-center p-4">
+                        <img src="assets/pacifico/typeform-logo.svg" alt="Logo de Typeform" class="h-12 w-auto mb-4">
+                        <h3 class="font-display font-semibold text-lg text-frost mt-2">Typeform</h3>
+                        <p class="text-sm text-white/65">Formularios</p>
+                    </div>
+                    <div class="flex flex-col items-center p-4">
+                        <img src="assets/pacifico/videoask-logo.svg"
+                            alt="Logo de VideoAsk" class="h-12 w-12 mb-4">
+                        <h3 class="font-display font-semibold text-lg text-frost mt-2">Video Ask</h3>
+                        <p class="text-sm text-white/65">Plataforma de Videos Interactivos</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (Traducido) -->
+    <footer class="py-12 border-t border-white/10 bg-surface">
+        <div class="container mx-auto px-6 text-center">
+            <a href="index-es.html"
+                class="font-display text-lg font-bold uppercase tracking-widest mb-2 inline-block hover:opacity-75 transition-opacity">YH</a>
+            <p class="text-xs text-white/70">© 2025 Yoanna Hernandez. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+

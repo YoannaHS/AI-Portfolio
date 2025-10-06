@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO & Meta Tags (En Español) -->
+    <title id="meta-title">Caso de Estudio: Acceso Biométrico al Campus - Retorno a Clases | Yoanna Hernandez</title>
+    <meta id="meta-description" name="description"
+        content="Un caso de estudio de Gestión de Producto sobre la implementación de tecnología biométrica para un retorno seguro al campus de la Universidad del Pacífico durante la crisis de la COVID-19.">
+    <meta id="meta-keywords" name="keywords"
+        content="Product Manager, caso de estudio, tecnología biométrica, reconocimiento facial, gestión de producto, COVID-19, educación superior, UX, Universidad del Pacífico, portfolio Yoanna Hernandez">
+    <meta id="meta-og-title" property="og:title"
+        content="Caso de Estudio: Acceso Biométrico al Campus | Yoanna Hernandez">
+    <meta id="meta-og-description" property="og:description"
+        content="Descubre cómo lideré la integración de tecnología biométrica para garantizar un retorno a clases seguro y eficiente, en mi transición al rol de Product Manager.">
+    <meta property="og:image" content="https://i.imgur.com/KqWqjUv.png">
+    <meta property="og:url" content="https://yoannahernandez.com/return-to-classes.html">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Dependencies -->
+    <script src="https://cdn.tailwindcss.com/3.4.1"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+
+    <!-- Tailwind Config -->
+        <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'display': ['"Space Grotesk"', 'sans-serif'],
+                        'body': ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        midnight: '#020b1a',
+                        deep: '#061a2f',
+                        ocean: '#0b2e4c',
+                        aqua: '#2fc3ff',
+                        accent: '#6f7cff',
+                        frost: '#d7f6ff',
+                        muted: '#8aa8c7',
+                        surface: '#10243a',
+                        surfaceAlt: '#0b1c33'
+                    },
+                    boxShadow: {
+                        glow: '0 24px 80px rgba(47, 195, 255, 0.25)',
+                    },
+                    borderRadius: {
+                        none: '0px',
+                        sm: '4px',
+                        DEFAULT: '10px',
+                        md: '16px',
+                        lg: '20px',
+                        xl: '28px',
+                        '2xl': '36px',
+                        '3xl': '48px',
+                        full: '9999px',
+                        button: '999px'
+                    },
+                    backgroundImage: {
+                        'hero-gradient': 'linear-gradient(135deg, #020b1a 0%, #082243 45%, #29bfff 100%)',
+                        'section-gradient': 'linear-gradient(155deg, rgba(4,19,35,0.96) 0%, rgba(10,42,68,0.94) 100%)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Styles -->
+    <style>
+        .cover-image-container .caption {
+            text-align: right;
+            margin-top: 1rem;
+            font-style: italic;
+            color: #d1d5db;
+            font-size: 0.9rem;
+        }
+
+        .video-background-iframe {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 100vw;
+            height: 56.25vw;
+            /* 16:9 Aspect Ratio */
+            min-height: 100vh;
+            min-width: 177.77vh;
+            /* 16:9 Aspect Ratio */
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+        }
+
+        .result-list li::before {
+            content: '\ea6d';
+            /* ri-checkbox-circle-line icon code */
+            font-family: 'remixicon' !important;
+            position: absolute;
+            left: 0;
+            top: 5px;
+            font-size: 1.1rem;
+            color: #007AFF;
+            /* tech-blue color */
+        }
+    </style>
+</head>
+
+<body class="font-body bg-midnight text-frost antialiased case-study">
+
+    <!-- Header -->
+    <header class="w-full bg-surface/80 backdrop-blur-sm z-50 sticky top-0 border-b border-white/10">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a class='text-lg font-bold uppercase tracking-widest hover:opacity-75 transition-opacity font-display' href='/'>YH</a>
+            <div class="flex items-center space-x-6">
+                <a class='group flex items-center text-sm uppercase tracking-wider text-white/75 hover:text-frost transition-colors' href='/#projects' id='nav-back-to-projects'>
+                    <i class="ri-arrow-left-line mr-2 transform group-hover:-translate-x-1 transition-transform"></i>
+                    Volver a Proyectos
+                </a>
+
+                <!-- Language Switcher to English -->
+                <a class='flex items-center text-sm uppercase tracking-wider text-white/75 hover:text-frost transition-colors' href='/project-return-to-classes' id='language-switcher' title='View in English'>
+                    <!-- UK Flag SVG -->
+                    <svg class="w-5 h-auto rounded-sm shadow-sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30">
+                        <clipPath id="a">
+                            <path d="M0 0v30h60V0z" />
+                        </clipPath>
+                        <clipPath id="b">
+                            <path d="M30 15h30v15H30v-15zM0 0h30v15H0V0z" />
+                        </clipPath>
+                        <g clip-path="url(#a)">
+                            <path d="M0 0v30h60V0z" fill="#00247d" />
+                            <path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6" />
+                            <path d="M0 0l60 30m0-30L0 30" clip-path="url(#b)" stroke="#cf142b" stroke-width="4" />
+                            <path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10" />
+                            <path d="M30 0v30M0 15h60" stroke="#cf142b" stroke-width="6" />
+                        </g>
+                    </svg>
+                    <span id="language-switcher-text" class="ml-2 font-semibold">EN</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="text-center container mx-auto px-6 pt-24 pb-16 md:pt-32 md:pb-24">
+            <p id="hero-kicker" class="text-sm uppercase tracking-widest text-white/70 mb-4">Product Manager | 2021 -
+                2022</p>
+            <h1 id="hero-title" class="font-display text-5xl md:text-7xl font-bold text-frost max-w-4xl mx-auto">
+                Retorno a Clases</h1>
+            <p id="hero-description" class="text-lg md:text-xl leading-relaxed mt-6 max-w-3xl mx-auto break-words">
+                En respuesta a los desafíos sin precedentes de la pandemia de COVID-19, lideré una iniciativa crítica en
+                la
+                Universidad del Pacífico. Este proyecto marcó mi transición al rol de <strong id="hero-desc-pm">Product
+                    Manager</strong>,
+                donde encabecé la integración de <span class="text-aqua" id="hero-desc-biometric">tecnología
+                    biométrica de vanguardia</span>
+                para el reconocimiento facial y la medición de temperatura. El objetivo era desarrollar un sistema
+                fluido y seguro dentro de la
+                app principal de la universidad, permitiendo un retorno seguro a las actividades presenciales para miles
+                de estudiantes y personal.
+            </p>
+        </section>
+
+        <!-- Cover Image -->
+        <div class="relative h-[60vh]">
+            <div class="w-full h-full relative cover-image-container">
+                <img id="cover-image" src="assets/return-to-classes/classroom-2.jpg" alt="Cover image of the project Return to Classes"
+                    class="w-full h-full object-center object-cover">
+                <div class="absolute inset-0 bg-midnight/60"></div>
+            </div>
+        </div>
+
+        <!-- Project Overview Section -->
+        <section class="container mx-auto px-6 pt-32 pb-24 md:pb-32">
+            <div class="max-w-3xl mx-auto text-left">
+                <div class="mb-8">
+                    <h2 id="overview-title" class="font-display text-4xl md:text-5xl font-bold text-frost">Resumen
+                        del Proyecto</h2>
+                    <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mt-4"></div>
+                </div>
+                <p id="overview-kicker" class="text-sm uppercase tracking-widest text-white/70 mb-4">APP MÓVIL -
+                    UNIVERSIDAD DEL PACÍFICO</p>
+                <p id="overview-description" class="text-lg leading-relaxed mt-6 break-words">
+                    La pandemia forzó un cambio global repentino hacia el aprendizaje en línea. Mientras las
+                    universidades planeaban el regreso
+                    al campus, el principal desafío era garantizar la salud y la seguridad de la comunidad, cumpliendo
+                    al mismo tiempo con los
+                    mandatos gubernamentales en constante evolución. Este proyecto buscaba crear una solución digital
+                    robusta para gestionar
+                    el acceso al campus, generando confianza entre estudiantes, familias y personal.
+                </p>
+            </div>
+        </section>
+
+        <!-- The Challenge Section -->
+        <section class="py-20 md:py-28 bg-section-gradient text-frost">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-12 md:gap-24 items-center">
+                    <div class="space-y-12 ml-12">
+                        <div class="text-left mb-12">
+                            <h2 id="challenge-title" class="font-display text-4xl md:text-5xl font-bold text-white">El
+                                Desafío</h2>
+                            <div class="w-24 h-0.5 bg-aqua mt-4"></div>
+                        </div>
+                        <div class="flex items-start gap-5">
+                            <div
+                                class="flex-shrink-0 w-12 h-12 bg-surfaceAlt rounded-full flex items-center justify-center mt-1">
+                                <i class="ri-shield-check-line text-aqua text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 id="challenge-item1-title" class="font-body text-lg font-bold text-frost">
+                                    Cumplimiento de Vacunación</h3>
+                                <p id="challenge-item1-desc" class="mt-2 text-white/65 leading-relaxed">
+                                    El acceso estaba reservado para personas con la pauta de vacunación completa, lo que
+                                    exigía
+                                    procesos de verificación fiables que no interrumpieran el flujo de usuarios.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-5">
+                            <div
+                                class="flex-shrink-0 w-12 h-12 bg-surfaceAlt rounded-full flex items-center justify-center mt-1">
+                                <i class="ri-temp-hot-line text-aqua text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 id="challenge-item2-title" class="font-body text-lg font-bold text-frost">
+                                    Monitoreo de Temperatura en Tiempo Real</h3>
+                                <p id="challenge-item2-desc" class="mt-2 text-white/65 leading-relaxed">
+                                    Se necesitaba una integración fluida de escaneo térmico para detectar rápidamente
+                                    riesgos
+                                    de salud en la entrada, manteniendo la fluidez operativa.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-5">
+                            <div
+                                class="flex-shrink-0 w-12 h-12 bg-surfaceAlt rounded-full flex items-center justify-center mt-1">
+                                <i class="ri-file-list-3-line text-aqua text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 id="challenge-item3-title" class="font-body text-lg font-bold text-frost">
+                                    Validación de la Declaración de Salud</h3>
+                                <p id="challenge-item3-desc" class="mt-2 text-white/65 leading-relaxed">
+                                    Se requería un sistema ágil para verificar las declaraciones de salud diarias y
+                                    denegar
+                                    el acceso cuando no se cumplían los criterios.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-5">
+                            <div
+                                class="flex-shrink-0 w-12 h-12 bg-surfaceAlt rounded-full flex items-center justify-center mt-1">
+                                <i class="ri-calendar-check-line text-aqua text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 id="challenge-item4-title" class="font-body text-lg font-bold text-frost">Acceso
+                                    solo con Asistencia Programada</h3>
+                                <p id="challenge-item4-desc" class="mt-2 text-white/65 leading-relaxed">
+                                    La entrada al campus se limitó a estudiantes con clases confirmadas, por lo que era
+                                    vital
+                                    cruzar los horarios con los controles de acceso.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-center items-center">
+                        <img id="challenge-image" src="assets/return-to-classes/alumnos_clase_hibrida.jpg" loading="lazy"
+                            alt="Terminal de control de acceso biométrico en la entrada de la universidad"
+                            class="w-full max-w-md h-auto md:h-[600px] object-cover shadow-xl">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Research Section -->
+        <section class="py-20 md:py-28">
+            <div class="max-w-5xl mx-auto px-6">
+                <div class="text-center mx-auto mb-16 md:mb-20">
+                    <h2 id="research-title" class="font-display text-4xl font-semibold text-frost">La Investigación
+                    </h2>
+                    <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mx-auto mt-4"></div>
+                </div>
+                <div class="space-y-20 md:space-y-28">
+
+                    <div class="grid md:grid-cols-2 gap-12 md:gap-16 items-center">
+                        <div class="text-left">
+                            <h3 id="research-item1-title"
+                                class="font-display text-3xl font-semibold text-white/90 mb-4">Evaluación y Benchmarking
+                                de Tecnología</h3>
+                            <p id="research-item1-desc" class="text-lg leading-relaxed">
+                                Nuestro equipo realizó un benchmark de soluciones de nueva generación para cumplir con
+                                los estrictos
+                                requisitos gubernamentales. Priorizamos tecnología capaz de medir la temperatura,
+                                realizar
+                                reconocimiento facial mediante identificación biométrica y vincular de forma segura
+                                estos datos con nuestra
+                                base de datos de usuarios para optimizar el acceso controlado.
+                            </p>
+                        </div>
+                        <div class="flex flex-col items-l">
+                            <img id="research-item1-image" src="assets/return-to-classes/portada-return-to-classes.png"
+                                loading="lazy" alt="Pantalla de inicio de la app UPexperience"
+                                class="max-h-[550px] shadow-2xl">
+                            <p id="research-item1-caption" class="text-left text-sm text-white/70 mt-4 italic">
+                                Tecnología biométrica</p>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-12 md:gap-16 items-center">
+                        <div class="text-left">
+                            <h3 id="research-item2-title"
+                                class="font-display text-3xl font-semibold text-white/90 mb-4">Investigación
+                                Cuantitativa</h3>
+                            <p id="research-item2-desc" class="text-lg leading-relaxed">
+                                Analicé datos cuantitativos sobre la ubicación geográfica y los tipos de dispositivos de
+                                los estudiantes.
+                                Dado que muchos habían regresado a sus ciudades de origen en todo Perú, esta
+                                investigación fue
+                                fundamental. Informó cambios clave en los procesos, permitiéndoles asistir a clases de
+                                forma remota sin
+                                necesidad de mudarse a la capital, garantizando así la continuidad y la accesibilidad.
+                            </p>
+                        </div>
+                        <div class="flex flex-col items-left md:order-first">
+                            <img id="research-item2-image" src="assets/return-to-classes/dashboard.png" loading="lazy"
+                                alt="Dashboard de analítica mostrando datos de usuarios" class="max-h-[550px]">
+                            <p id="research-item2-caption" class="text-left text-sm text-white/70 mt-4">Referencia
+                                visual basada en datos de Google Analytics 4 de UPexperience.</p>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-12 md:gap-16 items-center">
+                        <div class="text-left">
+                            <h3 id="research-item3-title"
+                                class="font-display text-3xl font-semibold text-white/90 mb-4">Entrevistas Cualitativas
+                                con Usuarios</h3>
+                            <p id="research-item3-desc" class="text-lg leading-relaxed">
+                                Realicé entrevistas directas con estudiantes para comprender sus percepciones y temores.
+                                Estos insights revelaron una profunda ansiedad por los riesgos para la salud,
+                                equilibrada con un fuerte
+                                deseo de volver a una vida universitaria vibrante. Este enfoque centrado en el usuario
+                                fue fundamental
+                                para diseñar una solución empática y eficaz.
+                            </p>
+                        </div>
+                        <div class="flex flex-col items-left">
+                            <img id="research-item3-image" src="assets/return-to-classes/interview.jpg" loading="lazy"
+                                alt="Una persona siendo entrevistada para investigación de usuario"
+                                class="max-h-[550px] shadow-2xl">
+                            <p id="research-item3-caption" class="text-left text-sm text-white/70 mt-4 italic">
+                                Entrevistas en profundidad</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- The Result Section -->
+        <section class="relative bg-section-gradient overflow-hidden">
+            <div class="relative min-h-screen flex items-center px-12 py-24 sm:px-32 md:px-16 lg:px-24">
+
+                <div class="absolute inset-0 z-10">
+                    <iframe class="video-background-iframe"
+                        src="https://www.youtube.com/embed/qgEdBzzC-0E?autoplay=1&mute=1&loop=1&playlist=qgEdBzzC-0E&controls=0&showinfo=0&modestbranding=1&start=57"
+                        frameborder="0" allow="autoplay; encrypted-media" title="Vídeo de fondo">
+                    </iframe>
+                </div>
+
+                <div class="absolute inset-0 z-20 bg-gradient-to-r from-black/95 via-black/80 to-black/30"></div>
+
+                <div class="relative z-30 max-w-xl text-white">
+                    <h2 id="result-title" class="font-display text-4xl md:text-5xl font-bold mb-6">El Resultado: Un
+                        Retorno Fluido</h2>
+                    <p id="result-description"
+                        class="text-base md:text-lg font-light leading-relaxed mb-8 text-white/60 break-words">
+                        Diseñamos un pasaporte digital integral dentro de la app UPexperience, priorizando una
+                        experiencia de usuario intuitiva, eficiente y segura para toda la comunidad universitaria.
+                    </p>
+                    <ul class="result-list space-y-4 mb-12 text-base md:text-lg break-words">
+                        <li id="result-li-1" class="pl-8 relative"><strong id="result-li-1-strong">Declaraciones de
+                                Salud Seguras:</strong> Implementadas para una verificación diaria fiable.</li>
+                        <li id="result-li-2" class="pl-8 relative"><strong id="result-li-2-strong">Reserva de Clases
+                                Sencilla:</strong> Lanzada para gestionar el aforo del campus con facilidad.</li>
+                        <li id="result-li-3" class="pl-8 relative"><strong id="result-li-3-strong">Control de Acceso
+                                Automatizado:</strong> Desplegado para garantizar un acceso totalmente automatizado y
+                            seguro.</li>
+                    </ul>
+                    <a id="result-button" href="https://youtu.be/5MMdS8AFOlE?si=uNYMzpHL2Ex6C6EO" target="_blank"
+                        class="inline-block bg-aqua text-white py-3 px-8 text-sm font-semibold tracking-wider rounded-full border-2 border-tech-blue hover:bg-transparent hover:text-aqua transition-all duration-300 transform hover:-translate-y-1">
+                        VER LAS FUNCIONALIDADES PRINCIPALES
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Final Product Section -->
+        <section class="py-20 md:py-28">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto mb-16 md:mb-20">
+                    <h2 id="product-title" class="font-display text-4xl font-semibold text-frost">El Producto Final
+                    </h2>
+                    <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mx-auto mt-4"></div>
+                </div>
+                <div id="carousel-container" class="relative max-w-4xl mx-auto">
+                    <div class="overflow-hidden relative">
+                        <div id="carousel-track" class="flex transition-transform duration-500 ease-in-out">
+                            <!-- Slide 1 -->
+                            <div class="carousel-slide flex-shrink-0 w-full px-2">
+                                <div class="grid md:grid-cols-2 gap-8 items-center bg-surface/80 backdrop-blur-lg rounded-2xl p-6 md:p-10">
+                                    <div class="text-left md:order-last">
+                                        <h3 id="product-slide1-title"
+                                            class="font-display text-2xl font-semibold text-white/90 mb-2">Pantalla de
+                                            Inicio Centralizada</h3>
+                                        <p id="product-slide1-desc" class="text-white/75 leading-relaxed">El panel
+                                            principal ofrecía acceso rápido a las declaraciones de salud, el estado de
+                                            vacunación y el horario de clases diario, centralizando todas las acciones
+                                            esenciales para el usuario.</p>
+                                    </div>
+                                    <div class="flex justify-center">
+                                        <div
+                                            class="w-full max-w-[250px] mx-auto bg-surface rounded-[2.5rem] border-8 border-white/10 shadow-xl overflow-hidden">
+                                            <img id="product-slide1-image" src="assets/return-to-classes/home.png"
+                                                alt="Maqueta: Pantalla de Inicio de la App">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide 2 -->
+                            <div class="carousel-slide flex-shrink-0 w-full px-2">
+                                <div class="grid md:grid-cols-2 gap-8 items-center bg-surface/80 backdrop-blur-lg rounded-2xl p-6 md:p-10">
+                                    <div class="text-left md:order-last">
+                                        <h3 id="product-slide2-title"
+                                            class="font-display text-2xl font-semibold text-white/90 mb-2">Reserva de
+                                            Clases</h3>
+                                        <p id="product-slide2-desc" class="text-white/75 leading-relaxed">Para
+                                            garantizar el distanciamiento social, los estudiantes podían ver los cupos
+                                            disponibles para sus clases y reservar su asistencia presencial con
+                                            antelación, gestionando eficazmente la densidad del campus.</p>
+                                    </div>
+                                    <div class="flex justify-center">
+                                        <div
+                                            class="w-full max-w-[250px] mx-auto bg-surface rounded-[2.5rem] border-8 border-white/10 shadow-xl overflow-hidden">
+                                            <img id="product-slide2-image" src="assets/return-to-classes/booking.png"
+                                                alt="Maqueta: Pantalla de Reserva de Clases">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide 3 -->
+                            <div class="carousel-slide flex-shrink-0 w-full px-2">
+                                <div class="grid md:grid-cols-2 gap-8 items-center bg-surface/80 backdrop-blur-lg rounded-2xl p-6 md:p-10">
+                                    <div class="text-left md:order-last">
+                                        <h3 id="product-slide3-title"
+                                            class="font-display text-2xl font-semibold text-white/90 mb-2">Carga Segura
+                                            de Documentos</h3>
+                                        <p id="product-slide3-desc" class="text-white/75 leading-relaxed">Una interfaz
+                                            dedicada y segura para enviar el comprobante de vacunación, con opciones
+                                            para tomar una foto o subir archivos, lo que agilizó el proceso de
+                                            verificación.</p>
+                                    </div>
+                                    <div class="flex justify-center">
+                                        <div
+                                            class="w-full max-w-[250px] mx-auto bg-surface rounded-[2.5rem] border-8 border-white/10 shadow-xl overflow-hidden">
+                                            <img id="product-slide3-image" src="assets/return-to-classes/form-covid.png"
+                                                alt="Maqueta: Formulario de Vacunación COVID-19">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide 4 -->
+                            <div class="carousel-slide flex-shrink-0 w-full px-2">
+                                <div class="grid md:grid-cols-2 gap-8 items-center bg-surface/80 backdrop-blur-lg rounded-2xl p-6 md:p-10">
+                                    <div class="text-left md:order-last">
+                                        <h3 id="product-slide4-title"
+                                            class="font-display text-2xl font-semibold text-white/90 mb-2">El Pase
+                                            Digital del Campus</h3>
+                                        <p id="product-slide4-desc" class="text-white/75 leading-relaxed">Implementamos
+                                            un sistema de identificación digital seguro para gestionar el acceso al
+                                            campus durante el retorno a la presencialidad. El acceso era condicional y
+                                            se otorgaba diariamente a través de un proceso de verificación automatizado.
+                                            La entrada solo se aprobaba si el sistema confirmaba que el estudiante tenía
+                                            clases programadas, su comprobante de vacunación registrado y había
+                                            presentado una declaración de salud que lo declaraba libre de síntomas de
+                                            COVID-19.</p>
+                                    </div>
+                                    <div class="flex justify-center">
+                                        <div
+                                            class="w-full max-w-[250px] mx-auto bg-surface rounded-[2.5rem] border-8 border-white/10 shadow-xl overflow-hidden">
+                                            <img id="product-slide4-image" src="assets/return-to-classes/fotocheck.png"
+                                                alt="Maqueta del pase digital del campus">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button id="prev-btn" aria-label="Diapositiva anterior"
+                        class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 bg-surface/80 backdrop-blur-sm p-2 rounded-full shadow-md hover:bg-surface transition hidden md:block">
+                        <i class="ri-arrow-left-s-line text-2xl text-white/90"></i>
+                    </button>
+                    <button id="next-btn" aria-label="Diapositiva siguiente"
+                        class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 bg-surface/80 backdrop-blur-sm p-2 rounded-full shadow-md hover:bg-surface transition hidden md:block">
+                        <i class="ri-arrow-right-s-line text-2xl text-white/90"></i>
+                    </button>
+                    <div id="carousel-nav" class="flex justify-center space-x-2 mt-8"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact & The Team Section -->
+        <section class="py-20 md:py-28 bg-surface/80 backdrop-blur-lg">
+            <div class="container mx-auto px-6 space-y-20 md:space-y-28">
+                <!-- Impact -->
+                <div>
+                    <div class="text-center max-w-2xl mx-auto">
+                        <h2 id="impact-title" class="font-display text-4xl font-semibold text-frost">Impacto</h2>
+                        <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mx-auto mt-4"></div>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto mt-16 text-center">
+                        <div class="py-12 px-8 bg-surface rounded-lg shadow-sm">
+                            <p id="impact-metric1-value" class="font-display text-5xl font-bold text-aqua">5,000+
+                            </p>
+                            <h3 id="impact-metric1-label" class="mt-4 font-semibold text-white/90">Estudiantes y
+                                Personal Registrados</h3>
+                        </div>
+                        <div class="py-12 px-8 bg-surface rounded-lg shadow-sm">
+                            <p id="impact-metric2-value" class="font-display text-5xl font-bold text-aqua">95%</p>
+                            <h3 id="impact-metric2-label" class="mt-4 font-semibold text-white/90">Tasa de Adopción</h3>
+                        </div>
+                        <div class="py-12 px-8 bg-surface rounded-lg shadow-sm">
+                            <p id="impact-metric3-value" class="font-display text-5xl font-bold text-aqua">>40%</p>
+                            <h3 id="impact-metric3-label" class="mt-4 font-semibold text-white/90">Aumento en la
+                                asistencia a clases híbridas</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- The Team & Details -->
+                <div>
+                    <div class="text-center max-w-2xl mx-auto">
+                        <h2 id="team-title" class="font-display text-4xl font-semibold text-frost">El Equipo y los
+                            Detalles</h2>
+                        <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mx-auto mt-4"></div>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto mt-16 text-left">
+                        <div class="p-8 bg-surface rounded-lg shadow-sm">
+                            <h3 id="team-role-title" class="font-display text-2xl font-semibold text-frost mb-4">Mi
+                                Rol</h3>
+                            <ul class="space-y-2 text-white/75 list-disc list-inside">
+                                <li id="team-role-1">Product Owner</li>
+                                <li id="team-role-2">Líder de UX</li>
+                            </ul>
+                        </div>
+                        <div class="p-8 bg-surface rounded-lg shadow-sm">
+                            <h3 id="team-composition-title"
+                                class="font-display text-2xl font-semibold text-frost mb-4">Composición del Equipo
+                            </h3>
+                            <ul class="space-y-2 text-white/75 list-disc list-inside">
+                                <li id="team-composition-1">Móvil: 4</li>
+                                <li id="team-composition-2">Backend y Arquitectura: 3</li>
+                                <li id="team-composition-3">Producto: 3</li>
+                                <li id="team-composition-4">UX/UI: 2</li>
+                            </ul>
+                        </div>
+                        <div class="p-8 bg-surface rounded-lg shadow-sm">
+                            <h3 id="team-timeline-title" class="font-display text-2xl font-semibold text-frost mb-4">
+                                Cronología</h3>
+                            <ul class="space-y-2 text-white/75 list-disc list-inside">
+                                <li id="team-timeline-1">3 Semanas: Definición y Diseño</li>
+                                <li id="team-timeline-2">7 Semanas: Desarrollo y Lanzamiento</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tools Section -->
+        <section class="py-20 md:py-28 bg-section-gradient text-frost">
+            <div class="container mx-auto px-6">
+                <h2 id="tools-title" class="font-display text-3xl font-semibold text-center text-white">Tecnologías y
+                    Herramientas Utilizadas</h2>
+                <div class="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center mt-12">
+                    <div class="flex flex-col items-center p-4">
+                        <img id="tool-figma-img"
+                            src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" alt="Logo de Figma"
+                            class="h-12 w-12 mb-4 filter invert">
+                        <h3 id="tool-figma-name" class="font-display font-semibold text-lg text-white mt-2">Figma</h3>
+                        <p id="tool-figma-desc" class="text-sm text-white/65">Prototipado y Diseño de UI</p>
+                    </div>
+                    <div class="flex flex-col items-center p-4">
+                        <img id="tool-jira-img" src="assets/return-to-classes/atlassian.svg" alt="Logo de Jira"
+                            class="h-12 w-12 mb-4">
+                        <h3 id="tool-jira-name" class="font-display font-semibold text-lg text-white mt-2">Jira</h3>
+                        <p id="tool-jira-desc" class="text-sm text-white/65">Colaboración en equipo</p>
+                    </div>
+                    <div class="flex flex-col items-center p-4">
+                        <img id="tool-firebase-img" src="assets/return-to-classes/firebase-wordmark.svg"
+                            alt="Logo de Firebase" class="h-12 w-auto mb-4">
+                        <h3 id="tool-firebase-name" class="font-display font-semibold text-lg text-white mt-2">Firebase
+                        </h3>
+                        <p id="tool-firebase-desc" class="text-sm text-white/65">Ciclo de vida del desarrollo</p>
+                    </div>
+                    <div class="flex flex-col items-center p-4">
+                        <img id="tool-postman-img" src="assets/return-to-classes/postman.svg" alt="Logo de Postman"
+                            class="h-12 w-12 mb-4">
+                        <h3 id="tool-postman-name" class="font-display font-semibold text-lg text-white mt-2">Postman
+                        </h3>
+                        <p id="tool-postman-desc" class="text-sm text-white/65">Documentación de API</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/10 bg-surface">
+        <div class="container mx-auto px-6 text-center">
+            <a class='font-display text-lg font-bold uppercase tracking-widest mb-2 inline-block hover:opacity-75 transition-opacity' href='/'>YH</a>
+            <p id="footer-copyright" class="text-xs text-white/70">© 2025 Yoanna Hernandez. Todos los derechos
+                reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Carousel Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const track = document.getElementById('carousel-track');
+            if (!track) return;
+
+            const slides = Array.from(track.children);
+            const nextButton = document.getElementById('next-btn');
+            const prevButton = document.getElementById('prev-btn');
+            const dotsNav = document.getElementById('carousel-nav');
+            let currentIndex = 0;
+
+            if (slides.length > 1) {
+                slides.forEach((_, index) => {
+                    const button = document.createElement('button');
+                    button.setAttribute('aria-label', `Ir a la diapositiva ${index + 1}`);
+                    button.classList.add('w-2', 'h-2', 'rounded-full', 'transition-all', 'duration-300');
+                    button.classList.add(index === 0 ? 'bg-surfaceAlt' : 'bg-white/30');
+                    button.addEventListener('click', () => goToSlide(index));
+                    dotsNav.appendChild(button);
+                });
+
+                const dots = Array.from(dotsNav.children);
+
+                const updateCarousel = () => {
+                    track.style.transform = `translateX(-${currentIndex * 100}%)`;
+
+                    dots.forEach((dot, index) => {
+                        dot.classList.toggle('bg-surfaceAlt', index === currentIndex);
+                        dot.classList.toggle('bg-white/30', index !== currentIndex);
+                    });
+
+                    prevButton.style.display = currentIndex === 0 ? 'none' : 'block';
+                    nextButton.style.display = currentIndex === slides.length - 1 ? 'none' : 'block';
+                };
+
+                const goToSlide = (index) => {
+                    if (index >= 0 && index < slides.length) {
+                        currentIndex = index;
+                        updateCarousel();
+                    }
+                };
+
+                nextButton.addEventListener('click', () => goToSlide(currentIndex + 1));
+                prevButton.addEventListener('click', () => goToSlide(currentIndex - 1));
+
+                updateCarousel();
+            } else {
+                nextButton.style.display = 'none';
+                prevButton.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+

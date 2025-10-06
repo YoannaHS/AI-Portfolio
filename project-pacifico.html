@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO & Meta Tags -->
+    <title>Case Study: Talent Acquisition UX at Universidad del Pacífico - Yoanna Hernandez</title>
+    <meta name="description"
+        content="A UX case study on increasing student enrolment at Universidad del Pacífico by 40% through interactive video and a redesigned digital strategy.">
+    <meta name="keywords"
+        content="UX case study, talent acquisition, university admissions, student enrolment, interactive video, user experience, Universidad del Pacífico, Yoanna Hernandez portfolio">
+    <meta property="og:title"
+        content="Case Study: Talent Acquisition UX at Universidad del Pacífico - Yoanna Hernandez">
+    <meta property="og:description"
+        content="Discover how a user-centred design approach led to a 40% increase in student applications for Universidad del Pacífico.">
+    <meta property="og:image" content="https://yoannahernandez.com/assets/projects/pacifico/og-image-pacifico.jpg">
+    <meta property="og:url" content="https://yoannahernandez.com/project-pacifico.html">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Dependencias -->
+    <script src="https://cdn.tailwindcss.com/3.4.1"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.min.css">
+
+    <!-- Configuración de Tailwind -->
+        <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'display': ['"Space Grotesk"', 'sans-serif'],
+                        'body': ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        midnight: '#020b1a',
+                        deep: '#061a2f',
+                        ocean: '#0b2e4c',
+                        aqua: '#2fc3ff',
+                        accent: '#6f7cff',
+                        frost: '#d7f6ff',
+                        muted: '#8aa8c7',
+                        surface: '#10243a',
+                        surfaceAlt: '#0b1c33'
+                    },
+                    boxShadow: {
+                        glow: '0 24px 80px rgba(47, 195, 255, 0.25)',
+                    },
+                    borderRadius: {
+                        none: '0px',
+                        sm: '4px',
+                        DEFAULT: '10px',
+                        md: '16px',
+                        lg: '20px',
+                        xl: '28px',
+                        '2xl': '36px',
+                        '3xl': '48px',
+                        full: '9999px',
+                        button: '999px'
+                    },
+                    backgroundImage: {
+                        'hero-gradient': 'linear-gradient(135deg, #020b1a 0%, #082243 45%, #29bfff 100%)',
+                        'section-gradient': 'linear-gradient(155deg, rgba(4,19,35,0.96) 0%, rgba(10,42,68,0.94) 100%)'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-body bg-midnight text-frost antialiased case-study">
+
+    <!-- Header -->
+    <header class="w-full bg-surface/80 backdrop-blur-sm z-50 sticky top-0 border-b border-white/10">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a class='text-lg font-bold uppercase tracking-widest hover:opacity-75 transition-opacity font-display' href='/'>YH</a>
+            <div class="flex items-center space-x-6">
+                <a class='group flex items-center text-sm uppercase tracking-wider text-white/75 hover:text-frost transition-colors' href='/#projects'>
+                    <i class="ri-arrow-left-line mr-2 transform group-hover:-translate-x-1 transition-transform"></i>
+                    Back to Projects
+                </a>
+                <!-- Language Switcher to Spanish -->
+                <a class='flex items-center text-sm uppercase tracking-wider text-white/75 hover:text-frost transition-colors' href='/project-pacifico-es' id='language-switcher' title='Ver en español'>
+                <!-- Spain Flag SVG -->
+                <svg class="w-5 h-auto rounded-sm shadow-sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+                    <path fill="#c60b1e" d="M0 0h900v600H0z"/>
+                    <path fill="#ffc400" d="M0 150h900v300H0z"/>
+                </svg>
+                <span id="language-switcher-text" class="ml-2 font-semibold">ES</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="text-center container mx-auto px-6 pt-24 pb-16 md:pt-32 md:pb-24">
+            <p class="text-sm uppercase tracking-widest text-white/70 mb-4">Landing Page - 2023</p>
+            <h1 class="font-display text-5xl md:text-7xl font-bold text-frost max-w-4xl mx-auto">Talent Acquisition
+            </h1>
+            <p class="text-lg md:text-xl leading-relaxed mt-6 max-w-3xl mx-auto break-words">
+                This initiative involved the development of a dynamic landing page using the VideoAsk platform, which
+                enables <span class="text-custom-rose">interactive video flows</span> tailored to user engagement.
+                Designed specifically for prospective university students, the landing page showcased real-life video
+                testimonials from current students at the Universidad del Pacífico. Through a highly personalised and
+                intuitive format, students candidly discussed their academic challenges, extracurricular activities, and
+                social experiences.
+                As a result, the landing page generated <span class="text-custom-rose">a 40% increase in leads</span>
+                from prospective applicants, demonstrating the effectiveness of the approach in engaging and converting
+                interested
+                students.
+            </p>
+        </section>
+
+        <!-- IMAGEN DE PORTADA A TODO LO ANCHO -->
+        <div class="w-full h-[60vh]">
+            <img src="assets/pacifico/fachada-up.jpg" alt="Campus de la Universidad del Pacífico"
+                class="w-full h-full object-cover object-top">
+        </div>
+
+
+        <!-- SECCIÓN 1: INTRO (FONDO BLANCO) -->
+        <section class="container mx-auto px-6 pt-24 pb-16 md:pt-32 md:pb-24">
+            <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+                <div class="flex justify-center md:justify-end">
+                    <div class="text-left max-w-lg">
+                        <!-- TÍTULO DE SECCIÓN MEJORADO -->
+                        <div class="mb-8">
+                            <h2 class="font-display text-4xl md:text-5xl font-bold text-frost">Project Overview</h2>
+                            <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mt-4"></div> <!-- LÍNEA DECORATIVA AÑADIDA -->
+                        </div>
+                        <p class="text-sm uppercase tracking-widest text-white/70 mb-4">WEBSITE - UNIVERSIDAD DEL
+                            PACÍFICO</p>
+                        <p class="text-lg leading-relaxed mt-6 break-words">
+                            Education in crisis due to COVID-19: How did the pandemic
+                            impact university enrolments? Over the past three years, there
+                            has been a noticeable decline in the number of applications and
+                            university admissions, a situation exacerbated by the pandemic.
+                            Given this scenario, the goal was to increase enrolments, and
+                            research methods were implemented to determine the best way to
+                            reach high school students in their final years.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex justify-center md:justify-start md:ml-12">
+                    <div
+                        class="relative w-[300px] h-[600px] bg-surfaceAlt rounded-[40px] border-[14px] border-white/10 overflow-hidden shadow-2xl">
+                        <video class="absolute top-0 left-0 w-full h-full object-cover"
+                            src="assets/pacifico/intro-video.mp4" autoplay loop muted playsinline></video>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: PROBLEMA (FONDO GRIS) -->
+        <section class="py-20 md:py-28 bg-surface/80 backdrop-blur-lg">
+            <div class="container mx-auto px-6">
+                <!-- TÍTULO DE SECCIÓN MEJORADO -->
+                <div class="text-center max-w-2xl mx-auto">
+                    <h2 class="font-display text-4xl font-semibold text-frost">The Problem</h2>
+                    <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mx-auto mt-4"></div> <!-- LÍNEA DECORATIVA AÑADIDA -->
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto mt-16 text-center">
+                    <div class="py-16 px-8 bg-surface">
+                        <h3 class="font-display text-xl font-semibold text-white/90 uppercase tracking-wider">
+                            Uncertainty about the transition</h3>
+                        <p class="mt-5 text-white/75">How can we showcase the university life of a student at La
+                            Pacífico?</p>
+                    </div>
+                    <div class="py-16 px-8 bg-surface">
+                        <h3 class="font-display text-xl font-semibold text-white/90 uppercase tracking-wider">Fear of
+                            choosing the wrong career</h3>
+                        <p class="mt-5 text-white/75">How can we help students choose a career that matches their
+                            vocation?</p>
+                    </div>
+                    <div class="py-16 px-8 bg-surface">
+                        <h3 class="font-display text-xl font-semibold text-white/90 uppercase tracking-wider">Lack of
+                            trust in content</h3>
+                        <p class="mt-5 text-white/75">How can we genuinely connect with students through an authentic
+                            message?</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: SOLUCIÓN (FONDO BLANCO) - DISEÑO SOFISTICADO CON VIDEOS VERTICALES -->
+        <section class="py-20 md:py-28">
+            <div class="container mx-auto px-6">
+                <!-- Título de la sección -->
+                <div class="text-center max-w-2xl mx-auto mb-16 md:mb-20">
+                    <h2 class="font-display text-4xl font-semibold text-frost">The Solution</h2>
+                    <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mx-auto mt-4"></div>
+                </div>
+
+                <!-- Rejilla principal de 2 columnas -->
+                <div class="grid md:grid-cols-2 gap-16 items-start">
+
+                    <!-- COLUMNA IZQUIERDA (TEXTO CON ESTILO) -->
+                    <div class="text-left">
+                        <p class="text-lg text-white/75 leading-relaxed mb-12 break-words">
+                            A landing page with interactive videos and a redesigned digital strategy to connect
+                            authentically with future students.
+                            By leveraging interactive video technology, the platform successfully translated genuine
+                            student voices into a compelling recruitment tool—positioning the university as the most
+                            suitable and inspiring choice through storytelling that felt both sincere and accessible.
+                        </p>
+
+                        <!-- Bloques de características con iconos -->
+                        <div class="space-y-10">
+                            <!-- Característica 1: Storytelling -->
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0 bg-surface p-3 rounded-full">
+                                    <i class="ri-movie-2-line text-white/75 text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-display text-2xl font-semibold text-white/90">Generate connection
+                                        through <span class="text-custom-rose">storytelling</span></h3>
+                                    <p class="mt-2 text-white/75 leading-relaxed">Sharing the university experience as
+                                        told by the students themselves.</p>
+                                </div>
+                            </div>
+                            <!-- Característica 2: Marketing -->
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0 bg-surface p-3 rounded-full">
+                                    <i class="ri-megaphone-line text-white/75 text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-display text-2xl font-semibold text-white/90">Redesign the Digital
+                                        Marketing strategy</h3>
+                                    <p class="mt-2 text-white/75 leading-relaxed">Email communication with content
+                                        related to careers of interest and data from academic advisors.</p>
+                                </div>
+                            </div>
+                            <!-- Característica 3: Workshops -->
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0 bg-surface p-3 rounded-full">
+                                    <i class="ri-lightbulb-flash-line text-white/75 text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-display text-2xl font-semibold text-white/90">Experiential Events
+                                        and
+                                        Workshops</h3>
+                                    <p class="mt-2 text-white/75 leading-relaxed">Career events must be dynamic so that
+                                        students
+                                        leave with a clearer and more practical idea of what to expect.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- COLUMNA DERECHA (VIDEO GRID VERTICAL) -->
+                    <div class="flex justify-center items-start gap-4 md:gap-6">
+                        <!-- Columna de videos de la izquierda -->
+                        <div class="flex flex-col gap-4 md:gap-6 w-1/2">
+                            <!-- Video 1 -->
+                            <div class="relative w-full aspect-[9/16] bg-surface/40 rounded-xl shadow-lg overflow-hidden">
+                                <!-- El video ocupa todo el espacio -->
+                                <video class="w-full h-full object-cover" autoplay loop muted playsinline>
+                                    <source src="assets/pacifico/alumno-1.mp4" type="video/mp4">
+                                </video>
+                                <div class="absolute inset-0 bg-midnight/40 z-20"></div>
+                                <!-- AQUÍ IRÁ TU ANIMACIÓN (con posicionamiento absoluto) -->
+                                <div class="absolute inset-0 flex justify-end items-end z-20">
+                                    <script
+                                        src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs"
+                                        type="module"></script>
+                                    <dotlottie-player
+                                        src="https://lottie.host/f274a017-420b-45a9-bb44-9a4940e99969/EGtMuPOS0s.lottie"
+                                        background="transparent" speed="1" style="width: 200px; height: 200px" loop
+                                        autoplay></dotlottie-player>
+                                </div>
+                            </div>
+                            <!-- Video 2 -->
+                            <div class="relative w-full aspect-[9/16] bg-surface/40 rounded-xl shadow-lg overflow-hidden">
+                                <!-- El video ocupa todo el espacio -->
+                                <video class="w-full h-full object-cover" autoplay loop muted playsinline>
+                                    <source src="assets/pacifico/alumno-2.mp4" type="video/mp4">
+                                </video>
+                                <div class="absolute inset-0 bg-midnight/40 z-20"></div>
+                                <!-- AQUÍ IRÁ TU ANIMACIÓN (con posicionamiento absoluto) -->
+                                <div class="absolute inset-0 flex justify-end items-end z-20">
+                                    <script
+                                        src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs"
+                                        type="module"></script>
+                                    <dotlottie-player
+                                        src="https://lottie.host/721cbd1d-e2c7-4fd6-a5e6-b196c4576942/IyjZG2D8qL.lottie"
+                                        background="transparent" speed="1" style="width: 200px; height: 200px" loop
+                                        autoplay></dotlottie-player>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Columna de videos de la derecha (desplazada hacia abajo) -->
+                        <div class="flex flex-col gap-4 md:gap-6 w-1/2 mt-12">
+                            <!-- Video 3 -->
+                            <div class="relative w-full aspect-[9/16] bg-surface/40 rounded-xl shadow-lg overflow-hidden">
+                                <!-- El video ocupa todo el espacio -->
+                                <video class="w-full h-full object-cover" autoplay loop muted playsinline>
+                                    <source src="assets/pacifico/alumno-3.mp4" type="video/mp4">
+                                </video>
+                                <div class="absolute inset-0 bg-midnight/40 z-20"></div>
+                                <!-- AQUÍ IRÁ TU ANIMACIÓN (con posicionamiento absoluto) -->
+                                <div class="absolute inset-0 flex justify-end items-end z-20">
+                                    <script
+                                        src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs"
+                                        type="module"></script>
+                                    <dotlottie-player
+                                        src="https://lottie.host/0a369486-81f8-4b7b-90f4-0aa1c96c813b/PdCYZjNrZg.lottie"
+                                        background="transparent" speed="1" style="width: 100px; height: 100px" loop
+                                        autoplay></dotlottie-player>
+                                </div>
+                            </div>
+                            <!-- Video 4 -->
+                            <div class="relative w-full aspect-[9/16] bg-surface/40 rounded-xl shadow-lg overflow-hidden">
+                                <!-- El video ocupa todo el espacio -->
+                                <video class="w-full h-full object-cover" autoplay loop muted playsinline>
+                                    <source src="assets/pacifico/alumno-4.mp4" type="video/mp4">
+                                </video>
+                                <div class="absolute inset-0 bg-midnight/40 z-20"></div>
+                                <!-- AQUÍ IRÁ TU ANIMACIÓN (con posicionamiento absoluto) -->
+                                <div class="absolute inset-0 flex justify-end items-end z-20">
+                                    <script
+                                        src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs"
+                                        type="module"></script>
+                                    <dotlottie-player
+                                        src="https://lottie.host/f274a017-420b-45a9-bb44-9a4940e99969/EGtMuPOS0s.lottie"
+                                        background="transparent" speed="1" style="width: 200px; height: 200px" loop
+                                        autoplay></dotlottie-player>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: THE TEAM (FONDO GRIS) - ESTILO ACTUALIZADO -->
+        <section class="py-20 md:py-28 bg-surface/80 backdrop-blur-lg">
+            <div class="container mx-auto px-6">
+                <!-- Título principal de la sección -->
+                <div class="text-center max-w-2xl mx-auto">
+                    <h2 class="font-display text-4xl font-semibold text-frost">The Team</h2>
+                    <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mx-auto mt-4"></div>
+                </div>
+
+                <!-- Rejilla con las 3 tarjetas, replicando el estilo de "The Problem" -->
+                <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto mt-16 text-ce">
+
+                    <!-- Tarjeta 1: My Role -->
+                    <div class="p-12 bg-surface rounded-lg">
+                        <h3 class="font-display text-2xl font-semibold text-frost mb-4">My Role</h3>
+                        <ul class="space-y-2 text-white/75">
+                            <li>• UX Designer</li>
+                            <li>• UX Researcher</li>
+                        </ul>
+                    </div>
+
+                    <!-- Tarjeta 2: Team -->
+                    <div class="p-12 bg-surface rounded-lg">
+                        <h3 class="font-display text-2xl font-semibold text-frost mb-4">Team</h3>
+                        <ul class="space-y-2 text-white/75">
+                            <li>• Marketing: 5</li>
+                            <li>• Product: 3</li>
+                            <li>• UX: 3</li>
+                            <li>• Architecture: 1</li>
+                        </ul>
+                    </div>
+
+                    <!-- Tarjeta 3: Timeline -->
+                    <div class="p-12 bg-surface rounded-lg">
+                        <h3 class="font-display text-2xl font-semibold text-frost mb-4">Timeline</h3>
+                        <ul class="space-y-2 text-white/75">
+                            <li>• 3 weeks: Research and supplier alliances</li>
+                            <li>• 5 weeks: Definition, design, and testing</li>
+                            <li>• 6 weeks: Implementation and production launch</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- SECCIÓN 5: RESULTADO (FONDO NEGRO) -->
+        <section class="py-20 md:py-28 bg-section-gradient text-frost">
+            <div class="container mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+                <div class="text-center md:text-left">
+                    <h2 class="font-display text-6xl md:text-8xl font-bold">The Result</h2>
+                    <i class="ri-arrow-down-line text-6xl mt-4"></i>
+                    <p class="mt-6 text-lg text-white/60 max-w-md">
+                        A web platform was implemented that allows applicants to share their university experiences
+                        through interactive videos, giving prospective students a clearer vision of university life.
+                    </p>
+                </div>
+                <div
+                    class="h-[400px] md:h-[500px] w-full bg-section-gradient rounded-lg overflow-hidden border-2 border-white/12">
+                    <div class="bg-surfaceAlt p-2 flex items-center space-x-2">
+                        <span class="w-3 h-3 bg-red-500 rounded-full"></span>
+                        <span class="w-3 h-3 bg-yellow-500 rounded-full"></span>
+                        <span class="w-3 h-3 bg-green-500 rounded-full"></span>
+                        <div class="flex-grow text-center">
+                            <a href="https://admision.up.edu.pe/vlog/" target="_blank"
+                                class="text-xs text-white/65 hover:text-white">https://admision.up.edu.pe/vlog/</a>
+                        </div>
+                    </div>
+                    <iframe src="https://admision.up.edu.pe/vlog/" class="w-full h-full" style="border:none;"
+                        title="Universidad del Pacífico Project Website"></iframe>
+                </div>
+            </div>
+        </section>
+        <!-- SECCIÓN 6: TECNOLOGÍAS (FONDO NEGRO) -->
+        <section class="py-20 md:py-28 bg-surface text-frost">
+            <div class="container mx-auto px-6">
+                <h2 class="font-display text-3xl font-semibold text-center text-frost">Technologies & Tools Used</h2>
+                <div class="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center mt-12">
+                    <div class="flex flex-col items-center p-4">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg"
+                            alt="Logo de Figma" class="h-12 w-12 mb-4 filter invert">
+                        <h3 class="font-display font-semibold text-lg text-frost mt-2">Figma</h3>
+                        <p class="text-sm text-white/65">Protyping and Design</p>
+                    </div>
+                    <div class="flex flex-col items-center p-4">
+                        <img src="assets/pacifico/loom.svg" alt="Logo de Loom" class="h-12 w-12 mb-4">
+                        <h3 class="font-display font-semibold text-lg text-frost mt-2">Loom</h3>
+                        <p class="text-sm text-white/65">Interviews</p>
+                    </div>
+                    <div class="flex flex-col items-center p-4">
+                        <img src="assets/pacifico/typeform-logo.svg" alt="Logo de Typeform" class="h-12 w-auto mb-4">
+                        <h3 class="font-display font-semibold text-lg text-frost mt-2">Typeform</h3>
+                        <p class="text-sm text-white/65">Forms</p>
+                    </div>
+                    <div class="flex flex-col items-center p-4">
+                        <img src="assets/pacifico/videoask-logo.svg"
+                            alt="Logo de VideoAsk" class="h-12 w-12 mb-4">
+                        <h3 class="font-display font-semibold text-lg text-frost mt-2">Video Ask</h3>
+                        <p class="text-sm text-white/65">Interactive video platform</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/10 bg-surface">
+        <div class="container mx-auto px-6 text-center">
+            <a class='font-display text-lg font-bold uppercase tracking-widest mb-2 inline-block hover:opacity-75 transition-opacity' href='/'>YH</a>
+            <p class="text-xs text-white/70">© 2025 Yoanna Hernandez. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+

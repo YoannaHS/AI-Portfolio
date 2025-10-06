@@ -1,0 +1,11 @@
+                                alt="Talent Acquisition – Universidad del Pacífico"
+                                class="w-full h-64 object-cover object-top transition-transform duration-500 group-hover:scale-105">
+                        </a>
+                    </div>
+                    <div class="flex items-center mb-3 justify-between">
+                        <h3 class="text-xl font-medium mr-3 break-words" id="projects-2-title">Talent Acquisition –
+                            Universidad del
+                            Pacífico</h3>
+                        <img src="assets/home/projects/logos/up_logo.png" alt="Universidad del Pacífico Logo"
+                            class="max-h-10 max-w-[80px] object-contain ml-4 self-start mt-1">
+                    </div>

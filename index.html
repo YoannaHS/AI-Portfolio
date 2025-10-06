@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoanna Hernandez - Product Manager & UX Leader</title>
+    <meta property="og:title" content="Yoanna Hernandez – Product Manager & UX Expert">
+    <meta property="og:description"
+        content="Especialista en UX y gestión de productos digitales. Portfolio profesional.">
+    <meta property="og:image" content="https://yoannahernandez.com/assets/preview.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Yoanna Hernandez – Product Manager & UX Expert">
+    <meta name="twitter:description" content="Portfolio UX y gestión de producto.">
+    <meta name="twitter:image" content="https://yoannahernandez.com/assets/preview.jpg">
+
+    <meta name="description"
+        content="Professional portfolio of Yoanna Hernandez, Product Manager & UX Leader specializing in digital product strategy and user experience design.">
+    <meta name="keywords"
+        content="UX Designer, UX Leader, Product Owner, UX Consultant, Product Manager, Design Strategist, Digital Product Specialist">
+    <!-- SCRIPT DE EMAILJS -->
+    <script type="text/javascript" defer src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+        <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'display': ['\"Space Grotesk\"', 'sans-serif'],
+                        'body': ['\"Inter\"', 'sans-serif'],
+                    },
+                    colors: {
+                        midnight: '#020b1a',
+                        deep: '#061a2f',
+                        ocean: '#0b2e4c',
+                        aqua: '#2fc3ff',
+                        accent: '#6f7cff',
+                        frost: '#d7f6ff',
+                        muted: '#8aa8c7',
+                        surface: '#10243a',
+                        surfaceAlt: '#0b1c33'
+                    },
+                    boxShadow: {
+                        glow: '0 24px 80px rgba(47, 195, 255, 0.25)',
+                    },
+                    borderRadius: {
+                        none: '0px',
+                        sm: '4px',
+                        DEFAULT: '10px',
+                        md: '16px',
+                        lg: '20px',
+                        xl: '28px',
+                        '2xl': '36px',
+                        '3xl': '48px',
+                        full: '9999px',
+                        button: '999px'
+                    },
+                    backgroundImage: {
+                        'hero-gradient': 'linear-gradient(135deg, #020b1a 0%, #082243 45%, #29bfff 100%)',
+                        'section-gradient': 'linear-gradient(155deg, rgba(4,19,35,0.96) 0%, rgba(10,42,68,0.94) 100%)'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <link rel="canonical" href="https://yoannahernandez.com/">
+    <meta property="og:url" content="https://yoannahernandez.com/">
+</head>
+
+<body class="font-body bg-midnight text-frost antialiased">
+    <!-- Header/Navigation -->
+    <header class="fixed w-full bg-midnight/80 backdrop-blur-lg border-b border-white/10 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold uppercase tracking-widest flex-shrink-0">
+                <a href="#">YH</a>
+            </div>
+
+            <!-- NAVEGACIÓN DESKTOP -->
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#about" id="nav-about" class="nav-link uppercase text-sm tracking-wider text-white/70 hover:text-aqua transition-colors">About</a>
+                <a href="#projects" id="nav-projects" class="nav-link uppercase text-sm tracking-wider text-white/70 hover:text-aqua transition-colors">Projects</a>
+                <a href="#process" id="nav-process" class="nav-link uppercase text-sm tracking-wider text-white/70 hover:text-aqua transition-colors">Process</a>
+                <a href="#experience" id="nav-experience"
+                    class="nav-link uppercase text-sm tracking-wider text-white/70 hover:text-aqua transition-colors">Experience</a>
+                <a href="#contact" id="nav-contact" class="nav-link uppercase text-sm tracking-wider text-white/70 hover:text-aqua transition-colors">Contact</a>
+                <!-- SELECTOR DE IDIOMA PARA DESKTOP -->
+                <div class="language-switch ml-6 relative">
+                    <div class="lang-trigger flex items-center cursor-pointer">
+                        <img src="https://flagcdn.com/gb.svg" alt="Current language"
+                            class="w-6 h-auto current-lang-flag">
+                        <span class="ml-2 uppercase text-sm tracking-wider current-lang-code">EN</span>
+                        <i class="ri-arrow-down-s-line ml-1"></i>
+                    </div>
+                    <div
+                        class="language-options hidden absolute right-0 mt-2 py-1 w-44 minimal-surface shadow-lg z-20">
+                        <a href="#" class="flex items-center px-4 py-2 text-sm text-white/80 hover:text-aqua/90 transition-colors"
+                            data-lang="en">
+                            <img src="https://flagcdn.com/gb.svg" alt="English" class="w-6 h-auto mr-3"><span
+                                id="lang-en-desktop">English</span>
+                        </a>
+                        <a href="#" class="flex items-center px-4 py-2 text-sm text-white/80 hover:text-aqua/90 transition-colors"
+                            data-lang="es">
+                            <img src="https://flagcdn.com/es.svg" alt="Español" class="w-6 h-auto mr-3"><span
+                                id="lang-es-desktop">Español</span>
+                        </a>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Botón de menú móvil -->
+            <button class="md:hidden w-8 h-8 flex items-center justify-center" id="mobileMenuButton">
+                <i class="ri-menu-line text-xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-surface/95 backdrop-blur-lg w-full absolute top-full left-0 py-6 shadow-lg border-b border-white/10" id="mobileMenu">
+            <div class="container mx-auto px-6 flex flex-col space-y-4">
+                <a href="#about" id="nav-about-mobile" class="uppercase text-sm tracking-wider py-2 text-white/70 hover:text-aqua transition-colors">About</a>
+                <a href="#projects" id="nav-projects-mobile" class="uppercase text-sm tracking-wider py-2 text-white/70 hover:text-aqua transition-colors">Projects</a>
+                <a href="#process" id="nav-process-mobile" class="uppercase text-sm tracking-wider py-2 text-white/70 hover:text-aqua transition-colors">Process</a>
+                <a href="#experience" id="nav-experience-mobile"
+                    class="uppercase text-sm tracking-wider py-2 text-white/70 hover:text-aqua transition-colors">Experience</a>
+                <a href="#contact" id="nav-contact-mobile" class="uppercase text-sm tracking-wider py-2 text-white/70 hover:text-aqua transition-colors">Contact</a>
+
+                <!-- SELECTOR DE IDIOMA PARA MÓVIL -->
+                <div class="language-switch py-2 relative">
+                    <div class="lang-trigger flex items-center cursor-pointer">
+                        <img src="https://flagcdn.com/gb.svg" alt="Current language"
+                            class="w-6 h-auto current-lang-flag">
+                        <span class="ml-2 uppercase text-sm tracking-wider current-lang-code">EN</span>
+                        <i class="ri-arrow-down-s-line ml-1"></i>
+                    </div>
+                    <div
+                        class="language-options hidden absolute left-0 mt-2 py-1 w-44 minimal-surface shadow-lg z-20">
+                        <a href="#" class="flex items-center px-4 py-2 text-sm text-white/80 hover:text-aqua/90 transition-colors"
+                            data-lang="en">
+                            <img src="https://flagcdn.com/gb.svg" alt="English" class="w-6 h-auto mr-3"><span
+                                id="lang-en-mobile">English</span>
+                        </a>
+                        <a href="#" class="flex items-center px-4 py-2 text-sm text-white/80 hover:text-aqua/90 transition-colors"
+                            data-lang="es">
+                            <img src="https://flagcdn.com/es.svg" alt="Español" class="w-6 h-auto mr-3"><span
+                                id="lang-es-mobile">Español</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex flex-col md:flex-row bg-hero-gradient text-frost overflow-hidden">
+        <div class="w-full md:w-1/2 flex flex-col justify-center items-start p-12 md:p-24 space-y-6">
+            <div class="uppercase tracking-[0.4em] text-xs text-white/70" id="hero-role">DIGITAL PRODUCT MANAGER</div>
+            <div class="uppercase tracking-[0.4em] text-[11px] text-white/60" id="hero-subtitle">UX DESIGNER</div>
+            <h1 class="text-5xl md:text-7xl font-display font-semibold" id="hero-name">YOANNA<br>HERNANDEZ</h1>
+            <div class="w-16 h-0.5 bg-aqua/80"></div>
+            <p class="text-lg text-white/80 max-w-xl" id="hero-tagline">Empowering teams to build meaningful digital experiences</p>
+            <a href="#contact" id="hero-button"
+                class="primary-cta px-8 py-3 uppercase text-xs tracking-[0.4em] whitespace-nowrap">Get
+                in touch</a>
+        </div>
+        <div class="w-full md:w-1/2 h-[60vh] md:h-auto relative flex items-end">
+            <img src="assets/home/portada/yoanna-hernandez.jpg" alt="Foto principal Yoanna Hernandez"
+                class="w-full h-full object-cover object-top hero-image-filter">
+            <div class="absolute inset-0 bg-gradient-to-t from-midnight/70 via-deep/20 to-transparent"></div><div class="absolute bottom-10 right-12 text-xs tracking-[0.5em] uppercase text-white/70">Portfolio</div>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section id="about" class="mt-24 relative py-24 scroll-mt-24 md:scroll-mt-28">
+        <div class="container mx-auto relative minimal-surface-strong px-8 py-16">
+            <div class="flex flex-col md:flex-row items-start gap-16">
+                <div class="w-full md:w-1/2 pr-0 md:pr-12 mb-12 md:mb-0">
+                    <h2 class="section-title text-3xl md:text-5xl font-semibold" id="about-title">About Me</h2>
+                    <div class="w-16 h-0.5 bg-aqua/60 mb-10"></div>
+                    <div class="space-y-6 break-words">
+                        <p id="about-p1" class="text-white/70 leading-relaxed">I am a passionate Product Manager and UX Leader with over 6 years of experience
+                            in digital product development. My focus is on understanding business challenges and user
+                            needs, creating scalable, engaging solutions with a strong emphasis on UX.</p>
+                        <p id="about-p2" class="text-white/70 leading-relaxed">With a background in both design and product management, I bring a unique
+                            perspective to every project. I believe in data-driven decision making, collaborative
+                            approaches, and continuous improvement.</p>
+                        <p id="about-p3" class="text-white/70 leading-relaxed"> Who am I? I’ve excellent interpersonal skills and a high level of empathy.
+                            These are qualities I have strengthened by working with people from diverse backgrounds,
+                            origins, and cultures, as well as through my travels.</p>
+                        <p id="about-p4" class="text-white/70 leading-relaxed">If you are looking for a passionate, creative Product Owner who is not afraid
+                            to take on challenging tasks, feel free to contact me.</p>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 relative flex items-center justify-center">
+                    <div class="relative w-full h-[600px] grid grid-cols-2 grid-rows-2 gap-4">
+                        <!-- Top Left (smaller) -->
+                        <div class="relative overflow-hidden shadow-lg">
+                            <img src="assets/home/about/1-top.jpg" alt="Exploring Kunstmuseum Basel"
+                                class="w-full h-full object-cover object-center" />
+                            <span
+                                class="absolute left-3 bottom-3 text-white text-xs bg-midnight/60 backdrop-blur-sm px-2 py-1 pointer-events-none select-none"
+                               >Exploring Kunstmuseum Basel</span>
+                        </div>
+                        <!-- Top Right (taller) -->
+                        <div class="relative row-span-2 overflow-hidden shadow-lg">
+                            <img src="assets/home/about/3-larg.jpg" alt="Paragliding in Freiburg"
+                                class="w-full h-full object-cover object-center" />
+                            <span
+                                class="absolute left-4 bottom-4 text-white text-xs bg-midnight/60 backdrop-blur-sm px-3 py-1 pointer-events-none select-none"
+                               >Traveling</span>
+                        </div>
+                        <!-- Bottom Left (smaller) -->
+                        <div class="relative overflow-hidden shadow-lg">
+                            <img src="assets/home/about/3-under.jpg" alt="Corsica – wild nature"
+                                class="w-full h-full object-cover object-center" />
+                            <span
+                                class="absolute left-2 bottom-2 text-white text-xs bg-midnight/60 backdrop-blur-sm px-2 py-1 pointer-events-none select-none"
+                               >A beautiful cafe to work in</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 scroll-mt-24 md:scroll-mt-28">
+        <div class="container mx-auto relative minimal-surface px-10 py-16">
+            <h2 class="text-3xl md:text-4xl font-medium mb-8 text-center break-words" id="projects-title">Highlighted
+                Projects</h2>
+            <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mx-auto mb-12"></div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Project 1 -->
+                <div class="project-card group relative minimal-surface-strong p-8 transition-transform duration-500 card-glow">
+                    <div class="overflow-hidden mb-6">
+                        <a href="project-bbva.html" class="project-link" data-es-url="project-bbva-es.html"
+                            target="_blank">
+                            <img src="assets/home/projects/BBVA_challenge.png" loading="lazy" alt="UX Challenge – BBVA"
+                                class="w-full h-64 object-cover object-top transition-transform duration-500 group-hover:scale-105">
+                        </a>
+                    </div>
+                    <div class="flex items-center mb-3 justify-between">
+                        <h3 class="text-xl font-medium mr-3 break-words" id="projects-1-title">UX Challenge – BBVA</h3>
+                        <img src="assets/home/projects/logos/logo-vector-bbva.jpg" alt="BBVA Logo"
+                            class="max-h-10 max-w-[80px] object-contain ml-4 self-start mt-1">
+                    </div>
+                    <p class="text-sm text-white/70 uppercase tracking-[0.3em] mb-4" id="projects-1-highlight">Reduced research time by 80%
+                    </p>
+                    <p class="text-white/70 leading-relaxed" id="projects-1-desc">Led a comprehensive UX redesign for BBVA's mobile
+                        banking
+                        application, The bank aimed to improve foreign exchange simulation within the BBVA app. The
+                        intention was to increase the number of transactions carried out through this process and to
+                        establish it as the go-to digital option for currency exchange among users.
+                        I decided to conduct research using ChatGPT and Alsoasked, implementing AI and maximising
+                        technology to overcome the challenge.</p>
+                    <div class="flex flex-wrap gap-2 mb-6 mt-6">
+                        <span class="text-xs px-3 py-1 border border-white/20 text-white/70">UX Research</span>
+                        <span class="text-xs px-3 py-1 border border-white/20 text-white/70">IA</span>
+                        <span class="text-xs px-3 py-1 border border-white/20 text-white/70">ChatGPT</span>
+                        <span class="text-xs px-3 py-1 border border-white/20 text-white/70">Product Strategy</span>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card group relative minimal-surface-strong p-8 transition-transform duration-500 card-glow">
+                    <div class="overflow-hidden mb-6">
+                        <a href="project-pacifico.html" class="project-link" data-es-url="project-pacifico-es.html"
+                            target="_blank">
+                            <img src="assets/home/projects/captaciones.png" loading="lazy"
+                                alt="Talent Acquisition – Universidad del Pacífico"
+                                class="w-full h-64 object-cover object-top transition-transform duration-500 group-hover:scale-105">
+                        </a>
+                    </div>
+                    <div class="flex items-center mb-3 justify-between">
+                        <h3 class="text-xl font-medium mr-3 break-words" id="projects-2-title">Talent Acquisition –
+                            Universidad del
+                            Pacífico</h3>
+                        <img src="assets/home/projects/logos/up_logo.png" alt="Universidad del Pacífico Logo"
+                            class="max-h-10 max-w-[80px] object-contain ml-4 self-start mt-1">
+                    </div>
+                    <p class="text-sm text-white/70 uppercase tracking-[0.3em] mb-4" id="projects-2-highlight">40% increase in registered
+                        users</p>
+                    <p class="text-white/70 leading-relaxed" id="projects-2-desc">Education in crisis due to COVID-19: How did the
+                        pandemic
+                        impact
+                        university enrolments? Over the past three years, there has been a noticeable decline in the
+                        number of applications and university admissions, a situation exacerbated by the pandemic. Given
+                        this scenario, the goal was to increase enrolments, and research methods were implemented to
+                        determine the best way to reach high school students in their final years.</p>
+                    <div class="flex flex-wrap gap-2 mb-6 mt-6">
+                        <span class="text-xs px-3 py-1 border border-white/20 text-white/70">Product Ownership</span>
+                        <span class="text-xs px-3 py-1 border border-white/20 text-white/70">Stakeholder Management</span>
+                        <span class="text-xs px-3 py-1 border border-white/20 text-white/70">Agile Development</span>
+                        <span class="text-xs px-3 py-1 border border-white/20 text-white/70">UX Strategy</span>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card group relative minimal-surface-strong p-8 transition-transform duration-500 card-glow">
+                    <div class="overflow-hidden mb-6">
+                        <a href="project-return-to-classes.html" class="project-link"
+                            data-es-url="project-return-to-classes-es.html" target="_blank">
+                            <img src="assets/home/projects/facial-recognition-2.jpg" loading="lazy"
+                                alt="MICE Tourism – PromPerú"
+                                class="w-full h-64 object-cover object-contain transition-transform duration-500 group-hover:scale-105">
+                        </a>
+                    </div>
+                    <div class="flex items-center mb-3 justify-between">
+                        <h3 class="text-xl font-medium mr-3 break-words" id="projects-3-title">Return to Classes - Biometric ID Technology</h3>
+                        <img src="assets/home/projects/logos/up_logo.png" alt="Universidad del Pacífico Logo"
+                            class="max-h-10 max-w-[80px] object-contain ml-4 self-start mt-1">
+                    </div>
+                    <p class="text-sm text-white/70 uppercase tracking-[0.3em] mb-4" id="projects-3-highlight">Led the implementation of
+                        essential features in the UPexperience app, enabling a safe and efficient hybrid return to
+                        campus life.</p>
+                    <p class="text-white/70 leading-relaxed" id="projects-3-desc">During the COVID-19 pandemic, the education sector
+                        underwent an
+                        unprecedented transformation—a sudden shift from in-person classes to a fully remote
+                        environment. This challenge required the rapid adaptation of methodologies and technologies, all
+                        while navigating ongoing changes in health regulations set by the WHO.
+                        In response to this scenario, I led the integration of key features in the UPexperience app as a
+                        Product Manager, enabling a safe and efficient return to campus through biometric technology.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6 mt-6">
+                        <span class="text-xs px-3 py-1 border border-white/20 text-white/70">Digital Strategy</span>
+                        <span class="text-xs px-3 py-1 border border-white/20 text-white/70">Biometric Technology</span>
+                        <span class="text-xs px-3 py-1 border border-white/20 text-white/70">EdTech Innovation</span>
+                        <span class="text-xs px-3 py-1 border border-white/20 text-white/70">Product Leadership</span>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-card group relative minimal-surface-strong p-8 transition-transform duration-500 card-glow">
+                    <div class="overflow-hidden mb-6">
+                        <a href="up-experience.html" class="project-link" data-es-url="up-experience-es.html"
+                            target="_blank">
+                            <img src="assets/up-experience/emprende-up.jpg" loading="lazy"
+                                alt="App UPexperience – Universidad del Pacífico"
+                                class="w-full h-64 object-cover object-top transition-transform duration-500 group-hover:scale-105">
+                        </a>
+                    </div>
+                    <div class="flex items-center mb-3 justify-between">
+                        <h3 class="text-xl font-medium mr-3 break-words" id="projects-4-title">App Uexperience –
+                            Uplanner
+                        </h3>
+                        <img src="assets/home/projects/logos/uplanner_logo.png" alt="Universidad del Pacífico Logo"
+                            class="max-h-10 max-w-10 object-contain ml-4 self-start mt-1">
+                    </div>
+                    <p class="text-sm text-white/70 uppercase tracking-[0.3em] mb-4" id="projects-4-highlight">Grew to over 20,000 active
+                        users across 4 Latin American countries</p>
+                    <p class="text-white/70 leading-relaxed" id="projects-4-desc">Led the development of a comprehensive mobile
+                        application
+                        enhancing the student experience at Universidad del Pacífico. The app integrated academic
+                        resources, campus services, and community features, resulting in 85% adoption among students.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6 mt-6">
+                        <span class="text-xs px-3 py-1 border border-white/20 text-white/70">Product Management</span>
+                        <span class="text-xs px-3 py-1 border border-white/20 text-white/70">UX/UI Design</span>
+                        <span class="text-xs px-3 py-1 border border-white/20 text-white/70">Agile Development</span>
+                        <span class="text-xs px-3 py-1 border border-white/20 text-white/70">User Testing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Work Process Section -->
+    <section id="process" class="py-24 scroll-mt-24 md:scroll-mt-28 relative">
+        <div class="container mx-auto relative minimal-surface px-10 py-16">
+            <h2 class="section-title text-3xl md:text-5xl font-semibold text-center mb-6" id="process-title">How I Work</h2>
+            <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mx-auto mb-12"></div>
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-8 text-sm">
+                <!-- Process 1 -->
+                <div class="text-center minimal-surface opacity-0 translate-y-8 transition-all duration-700 p-8" data-fade="1">
+                    <div
+                        class="w-16 h-16 flex items-center justify-center mx-auto mb-6 border border-white/20 rounded-full">
+                        <i class="ri-team-line ri-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-white" id="process-1-title">Stakeholder Management</h3>
+                    <p class="text-sm text-white/70 leading-relaxed" id="process-1-desc">I facilitate ongoing collaboration with key
+                        stakeholders to
+                        align project goals with user needs. By integrating business strategy, UX design,implementation,
+                        product management, and clear communication, I drive successful outcomes.</p>
+                </div>
+                <!-- Process 2 -->
+                <div class="text-center minimal-surface opacity-0 translate-y-8 transition-all duration-700 p-8" data-fade="2">
+                    <div
+                        class="w-16 h-16 flex items-center justify-center mx-auto mb-6 border border-white/20 rounded-full">
+                        <i class="ri-search-line ri-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-white" id="process-2-title">UX Research</h3>
+                    <p class="text-sm text-white/70 leading-relaxed" id="process-2-desc">Conducting comprehensive user research to
+                        understand
+                        behaviors, needs, and motivations, using methodologies such as interviews, surveys, and
+                        usability testing to inform product decisions.</p>
+                </div>
+                <!-- Process 3 -->
+                <div class="text-center minimal-surface opacity-0 translate-y-8 transition-all duration-700 p-8" data-fade="3">
+                    <div
+                        class="w-16 h-16 flex items-center justify-center mx-auto mb-6 border border-white/20 rounded-full">
+                        <i class="ri-lightbulb-line ri-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-white" id="process-3-title">Product Definition</h3>
+                    <p class="text-sm text-white/70 leading-relaxed" id="process-3-desc">I define the product vision and goals together
+                        with the team
+                        and key stakeholders. I ensure that the roadmap aligns with the business strategy and company
+                        values throughout the product lifecycle.</p>
+                </div>
+                <!-- Process 4 -->
+                <div class="text-center minimal-surface opacity-0 translate-y-8 transition-all duration-700 p-8" data-fade="4">
+                    <div
+                        class="w-16 h-16 flex items-center justify-center mx-auto mb-6 border border-white/20 rounded-full">
+                        <i class="ri-layout-line ri-xl"></i>
+                    </div>
+                    <!-- ID CORREGIDO AQUÍ -->
+                    <h3 class="text-lg font-semibold text-white" id="process-4-title">UX Design</h3>
+                    <p class="text-sm text-white/70 leading-relaxed" id="process-4-desc">Creating intuitive and engaging user experiences
+                        through
+                        wireframing, prototyping, and iterative design processes, focusing on usability,
+                        accessibility, and visual coherence.</p>
+                </div>
+                <!-- Process 5 -->
+                <div class="text-center minimal-surface opacity-0 translate-y-8 transition-all duration-700 p-8" data-fade="5">
+                    <div
+                        class="w-16 h-16 flex items-center justify-center mx-auto mb-6 border border-white/20 rounded-full">
+                        <i class="ri-list-check-2 ri-xl"></i>
+                    </div>
+                    <!-- ID CORREGIDO AQUÍ -->
+                    <h3 class="text-lg font-semibold text-white" id="process-5-title">Product Backlog</h3>
+                    <p class="text-sm text-white/70 leading-relaxed" id="process-5-desc">Continuous product evolution requires smart
+                        prioritization. I
+                        define and analyze KPIs to focus efforts and optimize the backlog while ensuring transparent
+                        stakeholder communication and integrating user feedback.</p>
+                </div>
+            </div>
+        </div>
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                function fadeInProcessCards() {
+                    const cards = document.querySelectorAll('#process [data-fade]');
+                    let delay = 0;
+                    cards.forEach(card => {
+                        setTimeout(() => {
+                            card.classList.remove('opacity-0', 'translate-y-8');
+                            card.classList.add('opacity-100', 'translate-y-0');
+                        }, delay);
+                        delay += 200;
+                    });
+                }
+                // Fade in when section is in viewport
+                function onScroll() {
+                    const section = document.getElementById('process');
+                    const rect = section.getBoundingClientRect();
+                    if (rect.top < window.innerHeight - 100) {
+                        fadeInProcessCards();
+                        window.removeEventListener('scroll', onScroll);
+                    }
+                }
+                window.addEventListener('scroll', onScroll);
+                onScroll();
+            });
+        </script>
+    </section>
+    <!-- Podcast Section -->
+    <section id="podcast" class="py-24 pb-32 scroll-mt-24 md:scroll-mt-28">
+        <div class="container mx-auto relative minimal-surface px-10 py-16">
+            <h2 class="text-3xl md:text-4xl font-medium mb-8 text-center" id="podcast-title">Featured Podcast</h2>
+            <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mx-auto mb-12"></div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+
+                <!-- Columna Izquierda: Descripción y Reproductor de Audio -->
+                <div class="bg-surface p-6 md:p-8 h-full">
+                    <h3 class="text-xl font-medium mb-4" id="podcast-episode-title">How AI is Revolutionising Product
+                        Management</h3>
+                    <div class="mb-4 text-white/70 text-sm">
+                        Episode 35 | June 11, 2025 | 54 MIN
+                    </div>
+                    <p class="mb-6 text-white/80" id="podcast-episode-desc1">
+                        In this episode, I discuss the changing roles of product owners and product managers in the
+                        technology industry. We highlight the significance of artificial intelligence in automating
+                        repetitive tasks and enhancing data analysis in product management.
+                    </p>
+                    <p class="mb-6 text-white/80" id="podcast-episode-desc2">
+                        Additionally, we emphasize the essential skills needed in this field, such as effective
+                        communication, adaptability, and autonomy.
+                    </p>
+                    <p class="mb-6 text-white/80" id="podcast-episode-desc3">
+                        Furthermore, we explore how artificial intelligence affects daily operations and the future of
+                        product management, underscoring the importance of validating and measuring the implementation
+                        of
+                        technological solutions.
+                    </p>
+                    <!-- Audio Player Section -->
+                    <div
+                        class="mt-8 flex items-center bg-surface rounded-full shadow-lg px-4 py-2 w-full max-w-md mx-auto space-x-3">
+                        <button id="audio-play" class="focus:outline-none" aria-label="Play/Pause">
+                            <i class="ri-play-fill text-xl text-frost" id="audio-play-icon"></i>
+                        </button>
+                        <span class="text-xs text-frost" id="audio-status-label">Start</span>
+                        <span class="text-white/60 text-xs">|</span>
+                        <span id="audio-current-time" class="text-purple-600 font-semibold text-xs">00:00</span>
+                        <span class="text-white/65 text-xs">/</span>
+                        <span id="audio-duration" class="text-purple-600 font-semibold text-xs">00:00</span>
+                        <input id="audio-progress" type="range" min="0" max="100" value="0"
+                            class="flex-1 accent-purple-600 h-0.5 mx-2 min-w-0" aria-label="Audio progress" />
+                        <button id="audio-speed" class="text-xs text-frost font-semibold focus:outline-none"
+                            aria-label="Playback speed">1x</button>
+                    </div>
+                    <audio id="podcast-audio" src="assets/audio/podcast_product_manager.mp3"></audio>
+                </div>
+
+                <!-- Columna Derecha: Video con Encabezado -->
+                <div class="w-full max-w-xl mx-auto overflow-hidden bg-surface p-6 mt-6 md:mt-0">
+                    <!-- Encabezado del Video -->
+                    <div class="p-2 flex items-center">
+                        <h3 class="text-xl font-medium mb-2" id="podcast-video-title">Watch Full Episode</h3>
+                    </div>
+                    <div class="mb-4 p-2 text-white/70 text-sm" id="podcast-video-subtitle">
+                        Collaboration with Alura Latam
+                    </div>
+                    <!-- Contenedor del Video -->
+                    <div class="w-full aspect-video relative group mb-8">
+                        <!-- Portada Clickable -->
+                        <div class="absolute inset-0 z-10 transition-opacity duration-300 group-hover:opacity-0 cursor-pointer"
+                            id="youtube-cover" style="opacity:1;">
+                            <img src="assets/home/podcast/cover.png" alt="Podcast Cover"
+                                class="w-full h-full object-cover absolute inset-0 z-0" />
+                            <div class="absolute inset-0 bg-midnight/60"></div>
+                            <div class="absolute inset-0 flex flex-col items-center justify-center">
+                                <button class="relative z-20" aria-label="Play video">
+                                    <svg class="w-20 h-20 text-white drop-shadow-lg" fill="currentColor"
+                                        viewBox="0 0 84 84">
+                                        <circle cx="42" cy="42" r="42" fill="rgba(0,0,0,0.5)" />
+                                        <polygon points="34,26 62,42 34,58" fill="white" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Iframe de YouTube -->
+                        <iframe class="w-full h-full"
+                            src="https://www.youtube.com/embed/wowGoJUyjqM?si=k7ura8lMBr9TJFx3&start=41&cc_lang_pref=es&cc_load_policy=1"
+                            title="YouTube video player" loading="lazy" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen></iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- SCRIPT PARA EL REPRODUCTOR DE YOUTUBE DEL PODCAST -->
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                const cover = document.getElementById('youtube-cover');
+                if (cover) {
+                    const iframe = cover.parentElement.querySelector('iframe');
+                    cover.addEventListener('click', function () {
+                        let src = iframe.getAttribute('src');
+                        if (!src.includes('autoplay=1')) {
+                            src += (src.includes('?') ? '&' : '?') + 'autoplay=1';
+                            iframe.setAttribute('src', src);
+                        }
+                        cover.style.opacity = '0';
+                        setTimeout(() => { cover.style.display = 'none'; }, 300);
+                    });
+                }
+            });
+        </script>
+
+        <!-- SCRIPT PARA EL REPRODUCTOR DE AUDIO (EL QUE FALTABA) -->
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                const audio = document.getElementById('podcast-audio');
+                const playBtn = document.getElementById('audio-play');
+                const playIcon = document.getElementById('audio-play-icon');
+                const durationSpan = document.getElementById('audio-duration');
+                const currentTimeSpan = document.getElementById('audio-current-time');
+                const progress = document.getElementById('audio-progress');
+                const speedBtn = document.getElementById('audio-speed');
+                const statusLabel = document.getElementById('audio-status-label');
+                let speeds = [1, 1.25, 1.5, 2];
+                let speedIndex = 0;
+
+                if (!audio) return; // Salir si el reproductor no está en la página
+
+                function formatTime(sec) {
+                    if (isNaN(sec)) return "00:00";
+                    let m = Math.floor(sec / 60);
+                    let s = Math.floor(sec % 60);
+                    return `${m < 10 ? '0' : ''}${m}:${s < 10 ? '0' : ''}${s}`;
+                }
+
+                function updatePlayPauseIcon() {
+                    if (audio.paused) {
+                        playIcon.classList.remove('ri-pause-fill');
+                        playIcon.classList.add('ri-play-fill');
+                        statusLabel.textContent = "Start";
+                    } else {
+                        playIcon.classList.remove('ri-play-fill');
+                        playIcon.classList.add('ri-pause-fill');
+                        statusLabel.textContent = "Pause";
+                    }
+                }
+
+                audio.addEventListener('loadedmetadata', function () {
+                    durationSpan.textContent = formatTime(audio.duration);
+                    currentTimeSpan.textContent = formatTime(audio.currentTime);
+                });
+
+                audio.addEventListener('timeupdate', function () {
+                    progress.value = audio.duration ? (audio.currentTime / audio.duration) * 100 : 0;
+                    currentTimeSpan.textContent = formatTime(audio.currentTime);
+                });
+
+                playBtn.addEventListener('click', function () {
+                    if (audio.paused) {
+                        audio.play();
+                    } else {
+                        audio.pause();
+                    }
+                });
+
+                audio.addEventListener('play', updatePlayPauseIcon);
+                audio.addEventListener('pause', updatePlayPauseIcon);
+
+                audio.addEventListener('ended', function () {
+                    playIcon.classList.remove('ri-pause-fill');
+                    playIcon.classList.add('ri-play-fill');
+                    statusLabel.textContent = "Start";
+                    progress.value = 0;
+                    currentTimeSpan.textContent = "00:00";
+                });
+
+                progress.addEventListener('input', function () {
+                    if (audio.duration) {
+                        audio.currentTime = (progress.value / 100) * audio.duration;
+                    }
+                });
+
+                speedBtn.addEventListener('click', function () {
+                    speedIndex = (speedIndex + 1) % speeds.length;
+                    audio.playbackRate = speeds[speedIndex];
+                    speedBtn.textContent = speeds[speedIndex] + "x";
+                });
+            });
+        </script>
+    </section>
+    <!-- CV/Experience -->
+    <section id="experience" class="w-full flex flex-col md:flex-row min-h-[600px] scroll-mt-24 md:scroll-mt-28">
+        <!-- Experience Timeline (Left/Top on mobile) -->
+        <div class="w-full md:w-1/2 minimal-surface-strong shadow-xl p-8 md:p-12 flex flex-col justify-center gap-6">
+            <h2 class="section-title text-3xl md:text-5xl font-semibold" id="experience-title">Professional Experience</h2>
+            <div class="w-16 h-0.5 bg-aqua/80"></div>
+            <div class="relative">
+                <!-- Timeline vertical line -->
+                <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-surface/60 rounded-full"></div>
+                <!-- Timeline items -->
+                <div class="timeline-item group relative pl-16 pr-8 mb-12 opacity-0 translate-y-8 transition-all duration-700 break-words"
+                    data-fade="1">
+                    <div
+                        class="absolute left-0 top-0 w-8 h-8 flex items-center justify-center text-aqua bg-surfaceAlt rounded-full border border-white/20 group-hover:scale-110 transition-transform duration-300">
+                        <i class="ri-robot-2-line text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-medium text-white" id="job1-title">Digital Product Consultant</h3>
+                    <p class="text-sm mb-1 text-white/60" id="job1-company">Freelancer - Remote</p>
+                    <p class="text-xs mb-4 text-white/65" id="job1-period">2024 - Present</p>
+                    <ul class="list-disc pl-5 text-sm text-white/70" id="job1-desc">
+                        <li>Designed and optimised conversational flows using generative AI tools such as ChatGPT and
+                            Gemini AI, including custom prompts for learning, research, and task automation.</li>
+                        <li>Developed landing pages with AI-generated code (Ready.AI), edited in Visual Studio and
+                            deployed via Netlify, reducing delivery time by over 40%.</li>
+                    </ul>
+                </div>
+                <div class="timeline-item group relative pl-16 pr-8 mb-12 opacity-0 translate-y-8 transition-all duration-700 break-words"
+                    data-fade="2">
+                    <div
+                        class="absolute left-0 top-0 w-8 h-8 flex items-center justify-center text-aqua bg-surfaceAlt rounded-full border border-white/20 shadow-lg group-hover:scale-110 transition-transform duration-300">
+                        <i class="ri-briefcase-2-line text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-medium text-white" id="job2-title">Product Manager</h3>
+                    <p class="text-sm mb-1 text-white/60" id="job2-company">Universidad del Pacífico - Remote</p>
+                    <p class="text-xs mb-4 text-white/65" id="job2-period">2021 - 2023</p>
+                    <ul class="list-disc pl-5 text-sm text-white/70" id="job2-desc">
+                        <li>Conceptualised and articulated project vision and objectives, managed the product backlog
+                            and planned the sprints
+                            using Agile Methodologies.</li>
+                        <li>Facilitated brainstorming sessions with stakeholders, including Product Managers,
+                            Researchers, Engineers, Web Developers, iOS and Android Developers, and User Experience
+                            specialists, to define the
+                            main functionalities and the MVP.</li>
+                        <li>Led Agile Ceremonies, including Daily Scrum, Sprint Planning, Refinement, and Sprint Review,
+                            across multidisciplinary teams with 15 members in 4 countries.</li>
+                    </ul>
+                </div>
+                <div class="timeline-item group relative pl-16 pr-8 mb-12 opacity-0 translate-y-8 transition-all duration-700 break-words"
+                    data-fade="3">
+                    <div
+                        class="absolute left-0 top-0 w-8 h-8 flex items-center justify-center text-aqua bg-surfaceAlt rounded-full border border-white/20 shadow-lg group-hover:scale-110 transition-transform duration-300">
+                        <i class="ri-user-star-line text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-medium text-white" id="job3-title">UX Designer Leader</h3>
+                    <p class="text-sm mb-1 text-white/60" id="job3-company">Universidad del Pacífico - Lima, Perú</p>
+                    <p class="text-xs mb-4 text-white/65" id="job3-period">2018 - 2021</p>
+                    <ul class="list-disc pl-5 text-sm text-white/70" id="job3-desc">
+                        <li>Led user research through contextual observation, interviews, focus groups, and both
+                            in-person and digital A/B testing.</li>
+                        <li>Conducted qualitative and quantitative data analysis to identify patterns, trends, and key
+                            user behaviours, driving data-informed design decisions.</li>
+                        <li>Trained the team to use UX tools and research methodologies, fostering a user-centered
+                            culture within the organisation.</li>
+                    </ul>
+                </div>
+            </div>
+            <a href="https://www.canva.com/design/DAGtI5D1O-E/XRGQvZMkZTDVnST3gLNNcg/view?utm_content=DAGtI5D1O-E&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8c9c92d54e"
+                target="_blank" id="experience-button"
+                class="mt-8 border border-white/20 px-8 py-3 uppercase text-sm tracking-wider hover:bg-surface hover:text-frost transition-colors !rounded-button whitespace-nowrap text-white self-start">Download
+                Full CV</a>
+        </div>
+        <!-- Background Image (Right/Bottom on mobile) -->
+        <div class="w-full md:w-1/2 min-h-[300px] md:min-h-0 relative">
+
+            <!-- 1. LA IMAGEN DE FONDO (AHORA UN <img> REAL) -->
+            <!-- Se estira para cubrir todo, se envía al fondo y se carga de forma diferida -->
+            <img src="assets/home/resume/background_cv.jpg" loading="lazy" alt=""
+                class="absolute inset-0 w-full h-full object-cover z-[-1]">
+
+            <!-- 2. La capa de opacidad (opcional, pero buena idea) -->
+            <div class="absolute inset-0 bg-midnight/60 z-[-1]"></div>
+
+            <!-- 3. Tu texto u otro contenido encima -->
+            <div class="absolute left-6 bottom-6 text-white">
+                Working from anywhere
+            </div>
+
+        </div>
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                const experienceSection = document.getElementById('experience');
+
+                // Si la sección no existe en la página, no hacemos nada.
+                if (!experienceSection) return;
+
+                // La función que realiza la animación sigue siendo la misma.
+                function fadeInTimelineItems() {
+                    const items = experienceSection.querySelectorAll('[data-fade]');
+                    let delay = 0;
+                    items.forEach(item => {
+                        setTimeout(() => {
+                            item.classList.remove('opacity-0', 'translate-y-8');
+                            item.classList.add('opacity-100', 'translate-y-0');
+                        }, delay);
+                        delay += 250;
+                    });
+                }
+
+                // Creamos el observador.
+                const observer = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        // Si la sección de experiencia está ahora visible...
+                        if (entry.isIntersecting) {
+                            // Ejecutamos la animación.
+                            fadeInTimelineItems();
+                            // Dejamos de observar la sección para que la animación no se repita.
+                            observer.unobserve(experienceSection);
+                        }
+                    });
+                }, {
+                    // threshold: 0.1 significa "actívate cuando al menos el 10% de la sección sea visible"
+                    threshold: 0.1
+                });
+
+                // Le decimos al observador que empiece a vigilar la sección de experiencia.
+                observer.observe(experienceSection);
+            });
+        </script>
+    </section>
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-24 bg-surface/80 backdrop-blur-lg scroll-mt-24 md:scroll-mt-28">
+        <div class="container mx-auto relative minimal-surface px-10 py-16">
+            <h2 class="text-2xl md:text-3xl font-medium mb-8 text-center" id="testimonials-title">Testimonials</h2>
+            <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mx-auto mb-12"></div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <!-- Testimonial 1 -->
+                <div class="flex flex-col items-center bg-surface/80 backdrop-blur-lg text-center h-full mt-8">
+                    <div class="w-20 h-20 md:w-24 md:h-24 mb-4 flex-shrink-0 flex items-center justify-center mx-auto">
+                        <img class="w-20 h-20 md:w-24 md:h-24 border border-white/20 rounded-full grayscale object-cover"
+                            src="assets/home/reviews/alexis_luyo.jpg" alt="Alexis Luyo">
+                    </div>
+                    <div>
+                        <p class="font-medium text-lg" id="testimonial1-name">Alexis Luyo</p>
+                        <p class="text-sm mb-2 text-white/75" id="testimonial1-position">
+                            Solutions Architect at Universidad del Pacífico
+                        </p>
+                        <p class="italic text-sm text-white/65 mt-8 break-words" id="testimonial1-text">
+                            "Yoanna always seeks to have a broad perspective on the environment and a deep understanding
+                            of the problem or reality being studied. With high empathy for users and an agile approach
+                            to project management, she manages to propose and build effective solutions."
+                        </p>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="flex flex-col items-center bg-surface/80 backdrop-blur-lg text-center h-full mt-8">
+                    <div class="w-20 h-20 md:w-24 md:h-24 mb-4 flex-shrink-0 flex items-center justify-center mx-auto">
+                        <img class="w-20 h-20 md:w-24 md:h-24 border border-white/20 rounded-full grayscale object-cover"
+                            src="assets/home/reviews/Enrique_Diaz.jpg" alt="Enrique Diaz">
+                    </div>
+                    <div>
+                        <p class="font-medium text-lg" id="testimonial2-name">Enrique Diaz</p>
+                        <p class="text-sm mb-2 text-white/75" id="testimonial2-position">
+                            Senior Technical Product Manager at U-planner
+                        </p>
+                        <p class="italic text-sm text-white/65 mt-8 break-words" id="testimonial2-text">
+                            "I am very pleased to recommend Yoanna Hernandez
+                            as an expert in Product Ownership and UX Design.
+                            During my time working with her, I witnessed her
+                            great skill in relating to end users and understanding
+                            their needs. Her focus on simplicity and usability is
+                            evident in everything she does and has greatly
+                            contributed to the success of the solutions that
+                            Uplanner has built."
+                        </p>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="flex flex-col items-center bg-surface/80 backdrop-blur-lg text-center h-full mt-8">
+                    <div class="w-20 h-20 md:w-24 md:h-24 mb-4 flex-shrink-0 flex items-center justify-center mx-auto">
+                        <img class="w-20 h-20 md:w-24 md:h-24 border border-white/20 rounded-full grayscale object-cover"
+                            src="assets/home/reviews/edgardo_flores.jpeg" alt="Edgardo Flores">
+                    </div>
+                    <div>
+                        <p class="font-medium text-lg" id="testimonial3-name">Edgardo Flores</p>
+                        <p class="text-sm mb-2 text-white/75" id="testimonial3-position">
+                            Mobile Team Lead at U.planner
+                        </p>
+                        <p class="italic text-sm text-white/65 mt-8 break-words" id="testimonial3-text">
+                            "Yoanna stands out for her ability to understand user needs and translate them into
+                            intuitive and attractive design solutions, even for mobile devices. Additionally, during the
+                            time we worked together, Yoanna was instrumental in facilitating collaboration between
+                            development teams, ensuring that business priorities aligned with user needs."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Languages Section -->
+    <section class="py-16 bg-surface">
+        <div class="container mx-auto relative minimal-surface px-10 py-16">
+            <h2 class="text-2xl md:text-3xl font-medium mb-12 text-center" id="languages-title">Languages</h2>
+            <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mx-auto mb-12"></div>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-12 md:gap-24 lg:gap-32">
+                <!-- English -->
+                <div class="text-center">
+                    <h3 class="text-xl font-medium mb-4" id="language1-title">English</h3>
+                    <div class="flex justify-center mb-2">
+                        <div class="w-3 h-3 bg-white/30 rounded-full mx-1"></div>
+                        <div class="w-3 h-3 bg-white/30 rounded-full mx-1"></div>
+                        <div class="w-3 h-3 bg-white/30 rounded-full mx-1"></div>
+                        <div class="w-3 h-3 bg-white/30 rounded-full mx-1"></div>
+                        <div class="w-3 h-3 bg-white/20 rounded-full mx-1"></div>
+                    </div>
+                    <p class="text-sm text-white/75" id="language1-level">Intermediate</p>
+                </div>
+                <!-- Spanish -->
+                <div class="text-center">
+                    <h3 class="text-xl font-medium mb-4" id="language2-title">Spanish</h3>
+                    <div class="flex justify-center mb-2">
+                        <div class="w-3 h-3 bg-white/30 rounded-full mx-1"></div>
+                        <div class="w-3 h-3 bg-white/30 rounded-full mx-1"></div>
+                        <div class="w-3 h-3 bg-white/30 rounded-full mx-1"></div>
+                        <div class="w-3 h-3 bg-white/30 rounded-full mx-1"></div>
+                        <div class="w-3 h-3 bg-white/30 rounded-full mx-1"></div>
+                    </div>
+                    <p class="text-sm text-white/75" id="language2-level">Native Speaker</p>
+                </div>
+                <!-- German -->
+                <div class="text-center">
+                    <h3 class="text-xl font-medium mb-4" id="language3-title">German</h3>
+                    <div class="flex justify-center mb-2">
+                        <div class="w-3 h-3 bg-white/30 rounded-full mx-1"></div>
+                        <div class="w-3 h-3 bg-white/30 rounded-full mx-1"></div>
+                        <div class="w-3 h-3 bg-white/20 rounded-full mx-1"></div>
+                        <div class="w-3 h-3 bg-white/20 rounded-full mx-1"></div>
+                        <div class="w-3 h-3 bg-white/20 rounded-full mx-1"></div>
+                    </div>
+                    <p class="text-sm text-white/75" id="language3-level">Basic</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-surface/80 backdrop-blur-lg scroll-mt-24 md:scroll-mt-28">
+        <div class="container mx-auto relative minimal-surface px-10 py-16">
+            <h2 class="section-title text-3xl md:text-5xl font-semibold text-center" id="contact-title">Get in Touch</h2>
+            <div class="w-20 h-px bg-gradient-to-r from-transparent via-aqua/60 to-transparent mx-auto mb-12"></div>
+            <div class="flex flex-col md:flex-row gap-12">
+                <!-- Contact Form -->
+                <div class="w-full md:w-1/2 mr-8">
+                    <!-- Añade un id al formulario -->
+                    <form id="contact-form" class="space-y-8" data-emailjs-service="YOUR_SERVICE_ID" data-emailjs-template="YOUR_TEMPLATE_ID" data-emailjs-public-key="YOUR_PUBLIC_KEY">
+                        <div>
+                            <label for="name" class="block text-sm uppercase tracking-[0.4em] text-white/70 mb-2"
+                                id="contact-name-label">Name</label>
+                            <!-- Añade name="name" -->
+                            <input type="text" id="name" name="name" required
+                                class="w-full py-2 px-0 bg-transparent border-b border-white/20 focus:outline-none focus:border-aqua transition-colors">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm uppercase tracking-[0.4em] text-white/70 mb-2"
+                                id="contact-email-label">Email</label>
+                            <!-- Añade name="email" -->
+                            <input type="email" id="email" name="email" required
+                                class="w-full py-2 px-0 bg-transparent border-b border-white/20 focus:outline-none focus:border-aqua transition-colors">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm uppercase tracking-[0.4em] text-white/70 mb-2"
+                                id="contact-message-label">Message</label>
+                            <!-- Añade name="message" -->
+                            <textarea id="message" name="message" rows="4" required
+                                class="w-full py-2 px-0 bg-transparent border-b border-white/20 focus:outline-none focus:border-aqua transition-colors"></textarea>
+                        </div>
+                        <label class="custom-checkbox flex items-start">
+                            <!-- Añade name="consent_checkbox" -->
+                            <input type="checkbox" name="consent_checkbox">
+                            <span class="checkmark mr-3"></span>
+                            <span class="text-sm" id="contact-consent">I agree to receive communications...</span>
+                        </label>
+                        <button type="submit"
+                            class="primary-cta px-10 py-3 uppercase text-xs tracking-[0.5em] !rounded-button whitespace-nowrap"
+                            id="contact-submit" disabled>Send Message</button>
+                    </form>
+                    <!-- Para mostrar mensajes de estado al usuario -->
+                    <p id="form-status" class="mt-4 text-sm"></p>
+                </div>
+                <!-- Contact Info -->
+                <div class="w-full md:w-1/2">
+                    <div class="mb-12">
+                        <h3 class="text-xl font-semibold text-white mb-6" id="contact-info-title">Contact Information</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-center">
+                                <div class="w-8 h-8 flex items-center justify-center mr-4">
+                                    <i class="ri-mail-line"></i>
+                                </div>
+                                <span id="contact-email">yoannahernandez.s@gmail.com</span>
+                            </li>
+                            <li class="flex items-center">
+                                <div class="w-8 h-8 flex items-center justify-center mr-4">
+                                    <i class="ri-phone-line"></i>
+                                </div>
+                                <span id="contact-phone">+41 77 407 1841</span>
+                            </li>
+                            <li class="flex items-center">
+                                <div class="w-8 h-8 flex items-center justify-center mr-4">
+                                    <i class="ri-map-pin-line"></i>
+                                </div>
+                                <span id="contact-location">Basel, Switzerland</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-white mb-6" id="contact-social-title">Connect With Me</h3>
+                        <div class="flex space-x-4">
+                            <a href="https://www.linkedin.com/in/yoannahernandez/" target="_blank"
+                                class="w-10 h-10 flex items-center justify-center border border-white/20 text-white/70 rounded-full hover:bg-aqua/10 hover:text-aqua transition-colors">
+                                <i class="ri-linkedin-fill"></i>
+                            </a>
+                            <a href="https://www.instagram.com/yoanna.hs/" target="_blank"
+                                class="w-10 h-10 flex items-center justify-center border border-white/20 text-white/70 rounded-full hover:bg-aqua/10 hover:text-aqua transition-colors">
+                                <i class="ri-instagram-fill"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+    <!-- Footer -->
+    <footer class="py-12 text-white/70">
+        <div class="container mx-auto relative minimal-surface px-10 py-16">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="text-xl font-bold uppercase tracking-widest mb-2">YH</div>
+                    <p class="text-sm opacity-70" id="footer-copyright">© 2025 Yoanna Hernandez. All rights reserved.
+                    </p>
+                </div>
+                <div class="flex flex-col md:flex-row items-center space-y-4 md:space-y-0 md:space-x-8">
+                    <a href="https://www.freeprivacypolicy.com/live/49a3381e-a56a-40d7-abca-4d00ca262e46"
+                        class="text-sm uppercase tracking-wider hover:opacity-70" id="footer-privacy">Privacy
+                        Policy</a>
+                    <a href="terms-conditions.html" class="text-sm uppercase tracking-wider hover:opacity-70"
+                        id="footer-terms">Terms of
+                        Use</a>
+
+                    <!-- CORRECCIÓN AQUÍ: SELECTOR DE IDIOMA PARA FOOTER -->
+                    <div class="language-switch relative">
+                        <div class="lang-trigger flex items-center cursor-pointer">
+                            <img src="https://flagcdn.com/gb.svg" alt="Current language"
+                                class="w-6 h-auto current-lang-flag">
+                            <span class="ml-2 uppercase text-sm tracking-wider current-lang-code">EN</span>
+                            <i class="ri-arrow-down-s-line ml-1"></i>
+                        </div>
+                        <!-- Menú desplegable hacia arriba en el footer -->
+                        <div
+                            class="language-options hidden absolute right-0 bottom-full mb-2 py-1 w-40 minimal-surface border border-white/10 rounded-md shadow-lg z-20">
+                            <a href="#" class="flex items-center px-4 py-2 text-sm hover:bg-white/10" data-lang="en">
+                                <img src="https://flagcdn.com/gb.svg" alt="English" class="w-6 h-auto mr-3"><span
+                                    id="lang-en-footer">English</span>
+                            </a>
+                            <a href="#" class="flex items-center px-4 py-2 text-sm hover:bg-white/10" data-lang="es">
+                                <img src="https://flagcdn.com/es.svg" alt="Español" class="w-6 h-auto mr-3"><span
+                                    id="lang-es-footer">Español</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Mobile Menu -->
+    <script id="mobileMenuScript">
+        document.addEventListener('DOMContentLoaded', function () {
+            const mobileMenuButton = document.getElementById('mobileMenuButton');
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenuButton.addEventListener('click', function () {
+                if (mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.remove('hidden');
+                    mobileMenuButton.innerHTML = '<i class="ri-close-line text-xl"></i>';
+                } else {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenuButton.innerHTML = '<i class="ri-menu-line text-xl"></i>';
+                }
+            });
+            // Close mobile menu when clicking on a link
+            const mobileLinks = mobileMenu.querySelectorAll('a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', function () {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenuButton.innerHTML = '<i class="ri-menu-line text-xl"></i>';
+                });
+            });
+        });
+    </script>
+    <!-- Project video hover/click Script -->
+    <script id="projectVideoHoverScript">
+        document.addEventListener('DOMContentLoaded', () => {
+    // Seleccionamos todas las tarjetas de proyecto
+    const projectCards = document.querySelectorAll('.project-card');
+
+    projectCards.forEach(card => {
+        const videoContainer = card.querySelector('.video-container');
+        const video = card.querySelector('.project-video');
+        
+        if (!videoContainer || !video) return;
+
+        // 1. Lógica para el hover (autoreproducción en mute)
+        videoContainer.addEventListener('mouseenter', () => {
+            // Solo reproducir en hover si no se ha hecho clic antes
+            // La presencia de los controles indica que se hizo clic
+            if (!video.hasAttribute('controls')) {
+                video.style.opacity = '0.75'; // Opacidad al 75%
+                video.play();
+            }
+        });
+
+        videoContainer.addEventListener('mouseleave', () => {
+            // Pausar y ocultar el video si el usuario no ha hecho clic
+            if (!video.hasAttribute('controls')) {
+                video.style.opacity = '0';
+                video.pause();
+            }
+        });
+
+        // 2. Lógica para el clic (reiniciar, activar audio y controles)
+        videoContainer.addEventListener('click', () => {
+            if (video.hasAttribute('controls')) {
+                // Si ya tiene controles, no hagas nada para permitir que el usuario use los controles
+                return;
+            }
+            
+            video.style.opacity = '1';       // Opacidad completa
+            video.muted = false;             // Activar el sonido
+            video.controls = true;           // Mostrar controles nativos del video
+            video.currentTime = 0;           // Reiniciar el video al principio
+            video.play();                    // Reproducir
+        });
+        
+        // Opcional: Resetear el estado si el video termina
+        video.addEventListener('ended', () => {
+             // Si el video termina, podemos ocultar los controles y resetearlo para el hover
+             // Esto es opcional, depende de la experiencia que desees
+             // video.removeAttribute('controls');
+             // video.muted = true;
+             // video.style.opacity = '0';
+        });
+    });
+});
+    </script>
+    <!-- Language menu toggle Script -->
+    <script id="languageMenuScript">
+        document.addEventListener('DOMContentLoaded', () => {
+            const switches = document.querySelectorAll('.language-switch');
+            function closeAll(except) {
+                switches.forEach(sw => {
+                    const menu = sw.querySelector('.language-options');
+                    if (menu && sw !== except) menu.classList.add('hidden');
+                });
+            }
+            switches.forEach(sw => {
+                const trigger = sw.querySelector('.lang-trigger');
+                const menu = sw.querySelector('.language-options');
+                if (!trigger || !menu) return;
+                trigger.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const isHidden = menu.classList.contains('hidden');
+                    closeAll(sw);
+                    if (isHidden) menu.classList.remove('hidden'); else menu.classList.add('hidden');
+                });
+            });
+            document.addEventListener('click', () => closeAll());
+        });
+    </script>
+    <!-- Contact form (EmailJS) Script -->
+    <script id="contactFormScript">
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('contact-form');
+            if (!form) return;
+            const consent = form.querySelector('input[name="consent_checkbox"]');
+            const submitBtn = document.getElementById('contact-submit');
+            const status = document.getElementById('form-status');
+
+            if (consent && submitBtn) {
+                const updateState = () => {
+                    submitBtn.disabled = !consent.checked;
+                };
+                updateState();
+                consent.addEventListener('change', updateState);
+            }
+
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                if (!window.emailjs) {
+                    if (status) status.textContent = 'Form service unavailable. Please try later.';
+                    return;
+                }
+                const serviceId = form.dataset.emailjsService || '';
+                const templateId = form.dataset.emailjsTemplate || '';
+                const publicKey = form.dataset.emailjsPublicKey || '';
+                if (!serviceId || !templateId || !publicKey || serviceId.startsWith('YOUR_') || templateId.startsWith('YOUR_') || publicKey.startsWith('YOUR_')) {
+                    if (status) status.textContent = 'Form not configured yet. Please try later.';
+                    return;
+                }
+                try {
+                    emailjs.init({ publicKey });
+                } catch (err) {
+                    // ignore if already initialized
+                }
+                try {
+                    if (submitBtn) submitBtn.disabled = true;
+                    if (status) status.textContent = 'Sending...';
+                    await emailjs.sendForm(serviceId, templateId, form);
+                    form.reset();
+                    if (consent) consent.checked = false;
+                    if (status) status.textContent = 'Message sent successfully. Thank you!';
+                } catch (err) {
+                    if (status) status.textContent = 'Failed to send. Please try again.';
+                } finally {
+                    if (submitBtn) submitBtn.disabled = true; // stays disabled until consent re-checked
+                }
+            });
+        });
+    </script>
+    <!-- Principal Script -->
+    <script src="js/lang.js"></script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

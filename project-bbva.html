@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO & Meta Tags -->
+    <title>Case Study: BBVA UX Challenge & AI - Yoanna Hernandez</title>
+    <meta name="description"
+        content="A detailed case study on enhancing BBVA's T-Cambio feature by leveraging AI for faster, more insightful user research.">
+    <meta property="og:title" content="Case Study: BBVA UX Challenge & AI - Yoanna Hernandez">
+    <meta property="og:description"
+        content="Discover how AI-driven research led to a successful UX redesign for BBVA's currency exchange feature.">
+    <meta property="og:image" content="https://yoannahernandez.com/assets/projects/bbva/og-image-bbva.jpg">
+    <meta property="og:url" content="https://yoannahernandez.com/project-bbva.html">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Dependencias -->
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+
+    <!-- Google Fonts (Sincronizado con index.html) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+
+    <!-- Configuración de Tailwind con Fuentes Personalizadas -->
+        <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'display': ['"Space Grotesk"', 'sans-serif'],
+                        'body': ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        midnight: '#020b1a',
+                        deep: '#061a2f',
+                        ocean: '#0b2e4c',
+                        aqua: '#2fc3ff',
+                        accent: '#6f7cff',
+                        frost: '#d7f6ff',
+                        muted: '#8aa8c7',
+                        surface: '#10243a',
+                        surfaceAlt: '#0b1c33'
+                    },
+                    boxShadow: {
+                        glow: '0 24px 80px rgba(47, 195, 255, 0.25)',
+                    },
+                    borderRadius: {
+                        none: '0px',
+                        sm: '4px',
+                        DEFAULT: '10px',
+                        md: '16px',
+                        lg: '20px',
+                        xl: '28px',
+                        '2xl': '36px',
+                        '3xl': '48px',
+                        full: '9999px',
+                        button: '999px'
+                    },
+                    backgroundImage: {
+                        'hero-gradient': 'linear-gradient(135deg, #020b1a 0%, #082243 45%, #29bfff 100%)',
+                        'section-gradient': 'linear-gradient(155deg, rgba(4,19,35,0.96) 0%, rgba(10,42,68,0.94) 100%)'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-body bg-midnight text-frost antialiased case-study">
+
+    <!-- Header -->
+    <header class="w-full bg-surface/80 backdrop-blur-sm z-50 sticky top-0 border-b border-white/10">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a class='text-lg font-bold uppercase tracking-widest hover:opacity-75 transition-opacity font-display' href='/'>YH</a>
+            <div class="flex items-center space-x-6">
+                <a class='group flex items-center text-sm uppercase tracking-wider text-white/75 hover:text-frost transition-colors' href='/#projects'>
+                    <i class="ri-arrow-left-line mr-2 transform group-hover:-translate-x-1 transition-transform"></i>
+                    Back to Projects
+                </a>
+                <!-- Language Switcher to Spanish -->
+                <a class='flex items-center text-sm uppercase tracking-wider text-white/75 hover:text-frost transition-colors' href='/project-bbva-es' id='language-switcher' title='Ver en español'>
+                <!-- Spain Flag SVG -->
+                <svg class="w-5 h-auto rounded-sm shadow-sm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+                    <path fill="#c60b1e" d="M0 0h900v600H0z"/>
+                    <path fill="#ffc400" d="M0 150h900v300H0z"/>
+                </svg>
+                <span id="language-switcher-text" class="ml-2 font-semibold">ES</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- SECCIÓN 1: INTRO (FONDO BLANCO) -->
+        <section class="text-center container mx-auto px-6 pt-24 pb-16 md:pt-32 md:pb-24">
+            <p class="text-sm uppercase tracking-widest text-white/70 mb-4">UX Challenge - 2024</p>
+            <h1 class="font-display text-5xl md:text-7xl font-bold text-frost max-w-4xl mx-auto">BBVA Bank with
+                ChatGPT
+            </h1>
+            <p class="text-lg md:text-xl leading-relaxed mt-6 max-w-3xl mx-auto">
+                A case study on enhancing BBVA's currency exchange feature by leveraging AI for faster, more insightful
+                user research, reducing investigation time by 80%.
+            </p>
+        </section>
+
+        <!-- IMAGEN DE PORTADA A TODO LO ANCHO -->
+        <div class="w-full h-[60vh]">
+            <img src="assets/home/projects/BBVA_challenge.png" alt="Architectural photo of the BBVA building"
+                class="w-full h-full object-cover">
+        </div>
+
+        <!-- SECCIÓN 2: RESEARCH (FONDO GRIS) -->
+        <section class="py-20 md:py-28 bg-surface/80 backdrop-blur-lg">
+            <div class="container mx-auto px-6">
+                <h2 class="font-display text-4xl font-semibold text-frost text-center">Research with AI</h2>
+                <p class="text-center max-w-3xl mx-auto mt-4 mb-16 text-white/75">
+                    To quickly understand the competitive landscape and potential user pain points, I used ChatGPT as a
+                    starting point. This allowed me to generate initial hypotheses and research questions in a fraction
+                    of the time.
+                </p>
+                <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                    <div class="p-8 bg-surface border border-white/10">
+                        <h3 class="font-display text-2xl font-semibold text-frost mb-4">The Prompt</h3>
+                        <p class="leading-relaxed">"Actúa como un experto en diseño UX del banco BBVA Perú. Eres el
+                            responsable de proponer mejoras en la funcionalidad T-Cambio. Realiza un análisis
+                            competitivo y toma en cuenta: propuesta de valor, satisfacción del usuario y características
+                            diferenciales. Formatea tu respuesta en formato tabla."</p>
+                    </div>
+                    <div>
+                        <img src="assets/bbva-project/bbva_research.png" loading="lazy"
+                            alt="ChatGPT's response with research questions"
+                            class="w-full h-auto shadow-xl border border-white/10">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: USER PERSONA (FONDO NEGRO) -->
+        <section class="py-20 md:py-28 bg-section-gradient text-frost">
+            <div class="container mx-auto px-6">
+                <h2 class="font-display text-4xl font-semibold text-center text-white">User Persona with AI</h2>
+                <p class="text-center max-w-3xl mx-auto mt-4 mb-16 text-white/65">
+                    With the initial insights, I prompted the AI to generate foundational user personas. These
+                    archetypes helped anchor a user-centered approach throughout the project, ensuring design decisions
+                    were based on relatable user needs.
+                </p>
+                <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                    <div class="md:order-last">
+                        <img src="assets/bbva-project/user-persona.png" loading="lazy"
+                            alt="Example of a User Persona generated by AI"
+                            class="w-full h-auto shadow-xl border border-white/15">
+                        <img src="assets/bbva-project/user-persona-2.png" loading="lazy"
+                            alt="Example of a User Persona generated by AI"
+                            class="w-full h-auto shadow-xl border border-white/15">
+                    </div>
+                    <div class="space-y-8">
+                        <div class="p-8 bg-section-gradient border border-white/15">
+                            <h3 class="font-display text-2xl font-semibold text-white mb-4">The Prompt</h3>
+                            <p class="leading-relaxed text-white/60">"Actúa como un UX Researcher. Genera 3 perfiles de
+                                user personas que necesiten comprar o vender dólares en la app del banco BBVA de Perú."
+                            </p>
+                        </div>
+                        <div class="p-8 bg-section-gradient border border-white/15">
+                            <h3 class="font-display text-2xl font-semibold text-white mb-4">AI-Generated Response</h3>
+                            <div class="text-white/60 leading-relaxed space-y-4">
+                                <p>Aquí tienes tres perfiles de user personas que podrían necesitar comprar o vender
+                                    dólares en la app del banco BBVA Perú:</p>
+                                <div class="pl-4">
+                                    <p class="font-medium text-white">1. Usuario Viajero:</p>
+                                    <ul class="list-disc list-inside ml-4 mt-2 space-y-1">
+                                        <li><strong>Nombre:</strong> Ana López</li>
+                                        <li><strong>Edad:</strong> 30 años</li>
+                                        <li><strong>Ocupación:</strong> Consultora de Marketing</li>
+                                        <li><strong>Descripción:</strong> Ana trabaja como consultora de marketing y
+                                            viaja frecuentemente por negocios. Necesita cambiar dólares constantemente
+                                            para sus viajes internacionales. Le gusta tener el control de sus finanzas y
+                                            prefiere realizar transacciones de divisas de forma rápida y segura a través
+                                            de su teléfono móvil mientras está en movimiento. Valora una aplicación
+                                            intuitiva y fácil de usar que le permita ver tasas de cambio actualizadas y
+                                            realizar transacciones sin complicaciones.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: USER STORIES (FONDO GRIS) -->
+        <section class="py-20 md:py-28 bg-surface/80 backdrop-blur-lg">
+            <div class="container mx-auto px-6">
+                <h2 class="font-display text-4xl font-semibold text-frost text-center">User Stories with AI</h2>
+                <p class="text-center max-w-3xl mx-auto mt-4 mb-16 text-white/75">
+                    To translate user needs and problems into actionable development items, I synthesized the research
+                    into clear problem statements and prompted the AI to draft user stories, including their acceptance
+                    criteria.
+                </p>
+                <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                    <div class="p-8 bg-surface border border-white/10">
+                        <h3 class="font-display text-2xl font-semibold text-frost mb-4">The Prompt</h3>
+                        <p class="leading-relaxed">"Actúa como Product Owner y en base a los siguientes problemas,
+                            redacta 4 historias de usuario: los usuarios necesitan acceso más rápido a T-Cambio, quieren
+                            un tipo de cambio preferencial, necesitan alertas de tipo de cambio y hay limitaciones en la
+                            variedad de divisas."</p>
+                    </div>
+                    <div>
+                        <img src="assets/bbva-project/user-histories.png" alt="User stories for the T-Cambio feature"
+                            loading="lazy" class="w-full h-auto shadow-xl border border-white/10">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 5: PROTOTIPO (FONDO BLANCO) -->
+        <section class="container mx-auto px-6 py-20 md:py-28">
+            <h2 class="font-display text-4xl font-semibold text-frost text-center">The Prototype</h2>
+            <div class="grid md:grid-cols-3 gap-12 items-center mt-16">
+                <div class="md:col-span-1 text-left space-y-4">
+                    <p class="text-lg">The final prototype integrates quick access to T-Cambio and a system of
+                        customizable alerts to enhance the user experience.</p>
+                    <p class="text-white/75">This interactive Figma prototype demonstrates the improved user flow,
+                        combining accessibility, speed, and personalization.</p>
+                </div>
+                <div class="md:col-span-2 h-[80vh] bg-surface border border-white/10">
+                    <iframe style="border: none;" width="100%" height="100%" loading="lazy"
+                        src="https://embed.figma.com/proto/P8IIjaH8V7zPm0fjvktleo/Reto-UX-%7C-BBVA-%7C-YoannaH?page-id=37%3A239&node-id=37-240&p=f&viewport=74%2C366%2C0.16&scaling=contain&content-scaling=responsive&starting-point-node-id=37%3A240&embed-host=share"
+                        allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 6: TECNOLOGÍAS (FONDO NEGRO) -->
+        <section class="py-20 md:py-28 bg-section-gradient text-frost">
+            <div class="container mx-auto px-6">
+                <h2 class="font-display text-3xl font-semibold text-center text-white">Technologies & Tools Used</h2>
+                <div class="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center mt-12">
+                    <div class="flex flex-col items-center p-4">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" alt="Figma Logo"
+                            class="h-12 w-12 mb-4 filter invert">
+                        <h3 class="font-display font-semibold text-lg text-white mt-2">Figma</h3>
+                        <p class="text-sm text-white/65">Prototyping & UI Design</p>
+                    </div>
+                    <div class="flex flex-col items-center p-4">
+                        <img src="assets/bbva-project/openai_dark.svg" alt="ChatGPT Logo" class="h-12 w-12 mb-4">
+                        <h3 class="font-display font-semibold text-lg text-white mt-2">ChatGPT</h3>
+                        <p class="text-sm text-white/65">AI-Powered Research</p>
+                    </div>
+                    <div class="flex flex-col items-center p-4">
+                        <img src="assets/bbva-project/also-asked.svg" alt="AlsoAsked Logo" class="h-12 w-auto mb-4">
+                        <h3 class="font-display font-semibold text-lg text-white mt-2">AlsoAsked</h3>
+                        <p class="text-sm text-white/65">User Intent Analysis</p>
+                    </div>
+                    <div class="flex flex-col items-center p-4">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg"
+                            alt="Tailwind CSS Logo" class="h-12 w-12 mb-4">
+                        <h3 class="font-display font-semibold text-lg text-white mt-2">Tailwind CSS</h3>
+                        <p class="text-sm text-white/65">Frontend Framework</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/10">
+        <div class="container mx-auto px-6 text-center">
+            <a class='font-display text-lg font-bold uppercase tracking-widest mb-2 inline-block hover:opacity-75 transition-opacity' href='/'>YH</a>
+            <p class="text-xs text-white/70">© 2025 Yoanna Hernandez. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+

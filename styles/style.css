@@ -1,0 +1,260 @@
+﻿:root {
+    --color-bg-900: #020b1a;
+    --color-bg-800: #061a2f;
+    --color-surface-strong: rgba(12, 36, 63, 0.9);
+    --color-surface-soft: rgba(8, 29, 55, 0.72);
+    --color-border: rgba(47, 195, 255, 0.32);
+    --color-text-primary: #f5fbff;
+    --color-text-secondary: #9bb7d4;
+    --color-accent: #2fc3ff;
+    --color-accent-strong: #6f7cff;
+    --color-danger: #ff6576;
+    --radius-xl: 32px;
+    --transition-base: all 240ms ease;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    background:
+        radial-gradient(circle at 20% -10%, rgba(47, 195, 255, 0.24), transparent 55%),
+        radial-gradient(circle at 85% 0%, rgba(111, 124, 255, 0.2), transparent 50%),
+        linear-gradient(140deg, #020b1a 0%, #061a2f 48%, #0b3458 76%, #1a8dc7 100%);
+    color: var(--color-text-primary);
+    font-family: 'Inter', sans-serif;
+    letter-spacing: -0.01em;
+    background-attachment: fixed;
+}
+
+body.dark-surface {
+    background:
+        radial-gradient(circle at 15% 15%, rgba(47, 195, 255, 0.18), transparent 45%),
+        radial-gradient(circle at 88% 8%, rgba(111, 124, 255, 0.15), transparent 50%),
+        linear-gradient(160deg, #020b1a 0%, #071d34 52%, #0f3255 80%, #189ad8 100%);
+}
+
+.minimal-surface {
+    background: var(--color-surface-soft);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 22px 80px rgba(2, 15, 32, 0.35);
+}
+
+.minimal-surface-strong {
+    background: var(--color-surface-strong);
+    border: 1px solid rgba(122, 140, 255, 0.25);
+}
+
+.minimal-border {
+    border: 1px solid var(--color-border);
+}
+
+.text-muted {
+    color: var(--color-text-secondary);
+}
+
+a,
+button {
+    transition: var(--transition-base);
+}
+
+.primary-cta {
+    background: var(--color-accent);
+    color: #041024;
+    border-radius: 999px;
+    box-shadow: 0 20px 48px rgba(47, 195, 255, 0.35);
+}
+
+.primary-cta:hover,
+.primary-cta:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: 0 28px 64px rgba(47, 195, 255, 0.45);
+}
+
+.secondary-cta {
+    background: transparent;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-primary);
+    border-radius: 999px;
+}
+
+.secondary-cta:hover,
+.secondary-cta:focus-visible {
+    border-color: rgba(111, 124, 255, 0.45);
+    color: var(--color-accent);
+}
+
+.glass-panel {
+    background: linear-gradient(160deg, rgba(6, 26, 47, 0.82), rgba(8, 32, 59, 0.66));
+    border: 1px solid rgba(47, 195, 255, 0.2);
+    backdrop-filter: blur(16px);
+    border-radius: 999px;
+}
+
+.hero-image-filter {
+    filter: saturate(120%) hue-rotate(-6deg) brightness(1.08) contrast(1.04);
+    mix-blend-mode: screen;
+}
+
+.card-glow:hover {
+    box-shadow: 0 30px 80px rgba(47, 195, 255, 0.3);
+    transform: translateY(-6px);
+}
+
+.section-title {
+    font-family: 'Space Grotesk', sans-serif;
+    letter-spacing: -0.025em;
+}
+
+.responsive-grid {
+    display: grid;
+    gap: 1.75rem;
+}
+
+@media (min-width: 768px) {
+    .responsive-grid.md-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .responsive-grid.md-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1024px) {
+    .responsive-grid.lg-4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+header a {
+    font-family: 'Space Grotesk', sans-serif;
+    letter-spacing: 0.18em;
+}
+
+.language-switch .lang-trigger {
+    color: var(--color-text-primary);
+    gap: 0.4rem;
+}
+
+.language-options {
+    border-radius: 20px;
+    border: 1px solid var(--color-border);
+    backdrop-filter: blur(16px);
+}
+
+.language-options a {
+    font-family: 'Inter', sans-serif;
+}
+
+.language-options a:hover {
+    background: rgba(47, 195, 255, 0.08);
+}
+
+.section-title {
+    text-transform: uppercase;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 2px;
+    margin-top: 14px;
+    background: linear-gradient(90deg, transparent, var(--color-accent), transparent);
+}
+
+#projects .project-card img,
+#projects .project-card video {
+    border-radius: 18px;
+}
+
+#projects .project-card h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    letter-spacing: -0.01em;
+}
+
+#projects .project-card .flex.items-center img {
+    filter: saturate(80%);
+}
+
+[data-fade] {
+    will-change: transform, opacity;
+}
+
+footer {
+    background: rgba(2, 11, 26, 0.85);
+    border-top: 1px solid rgba(111, 124, 255, 0.15);
+    letter-spacing: 0.12em;
+}
+
+footer a {
+    color: var(--color-text-secondary);
+}
+
+footer a:hover {
+    color: var(--color-accent);
+}
+.case-study section.container {
+    background: linear-gradient(160deg, rgba(10, 38, 63, 0.92), rgba(7, 29, 52, 0.76));
+    border: 1px solid rgba(47, 195, 255, 0.2);
+    border-radius: 32px;
+    box-shadow: 0 30px 90px rgba(2, 12, 28, 0.45);
+    padding: clamp(2.5rem, 4vw, 4rem);
+    margin-bottom: clamp(3rem, 6vw, 5rem);
+}
+
+.case-study section > .container {
+    background: linear-gradient(160deg, rgba(12, 36, 63, 0.85), rgba(8, 32, 59, 0.65));
+    border: 1px solid rgba(111, 124, 255, 0.25);
+    border-radius: 32px;
+    box-shadow: 0 26px 82px rgba(2, 12, 28, 0.35);
+    padding: clamp(2.5rem, 4vw, 4rem);
+}
+
+.case-study section.no-surface > .container,
+.case-study section.no-surface.container {
+    background: none;
+    border: none;
+    box-shadow: none;
+}
+
+.case-study h1,
+.case-study h2,
+.case-study h3,
+.case-study h4 {
+    font-family: 'Space Grotesk', sans-serif;
+    letter-spacing: -0.01em;
+}
+
+.case-study strong {
+    color: var(--color-accent);
+}
+
+.case-study .pill,
+.case-study .tag,
+.case-study .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid rgba(47, 195, 255, 0.35);
+    background: rgba(15, 52, 92, 0.4);
+    color: var(--color-text-primary);
+    font-size: 0.75rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.case-study .card {
+    border-radius: 28px;
+    border: 1px solid rgba(47, 195, 255, 0.22);
+    background: linear-gradient(170deg, rgba(10, 34, 58, 0.85), rgba(6, 20, 36, 0.75));
+    box-shadow: 0 18px 60px rgba(2, 10, 24, 0.45);
+    padding: 2rem;
+}
